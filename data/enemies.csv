@@ -1,0 +1,4 @@
+﻿id,name,hp,speed,radius,height,mass,coins,coreDamage,launchResist,aggroRange,attackRange,attackDamage,attackWindup,attackInterval
+fluff_small,꼬마 털뭉치,38,4.3,0.42,0.95,1,28,1,0,0,1.2,5,0.35,1.2
+fluff_big,왕 털뭉치,120,3,0.7,1.9,3,60,2,0.2,4.5,1.9,14,0.45,1.5
+block_golem,블록 골렘,420,1.9,0.95,2.6,9,160,5,0.72,3.2,2.4,28,0.7,2.2

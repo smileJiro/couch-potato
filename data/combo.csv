@@ -1,0 +1,4 @@
+﻿id,damage,range,arc,windup,recover,chainWindow,lunge,launchForward,launchUp,stun,hitstop,shake
+swing1,14,2.7,130,0.09,0.2,0.45,2.5,2.5,0,0.3,0.035,0.12
+swing2,16,2.7,140,0.09,0.22,0.5,2.5,2.5,0,0.35,0.04,0.15
+swing3,26,3.1,150,0.2,0.4,0,5,13,7.5,0,0.09,0.4

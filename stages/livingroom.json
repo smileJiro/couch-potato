@@ -1,0 +1,24 @@
+{
+  "id": "livingroom", "name": "거실", "subtitle": "소파만은 절대 못 내줘", "theme": "livingroom",
+  "coreName": "소파", "coreModel": "couch", "coreHp": 20, "startCoins": 1800,
+  "tileSize": 2, "wallHeight": 5, "fenceHeight": 1.5, "ceilingHeight": 5, "doorHeight": 3.4, "fullCeiling": true,
+  "map": [
+    "   FFSSSFF       ",
+    "   FF...FF       ",
+    "#####DDD#####    ",
+    "#B.........B#    ",
+    "#...........#    ",
+    "#...........#    ",
+    "####...###..#FFFF",
+    "#...........#..ZF",
+    "#...........D..ZF",
+    "#B..........D..ZF",
+    "#....oo.....#FFFF",
+    "#...........#    ",
+    "#B....P....B#    ",
+    "#...........#    ",
+    "#.....C.....#    ",
+    "#...........#    ",
+    "#############    "
+  ]
+}

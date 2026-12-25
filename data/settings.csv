@@ -1,0 +1,60 @@
+﻿id,value,description
+player.hp,100,루의 체력
+player.speed,6.8,걷는 속도 (m/s)
+player.sprint,1.45,달리기 배율
+player.accel,70,가속도. 클수록 조작이 즉각적이다
+player.jumpSpeed,8.5,점프 속도
+player.radius,0.45,충돌 반지름
+player.height,1.8,충돌 키
+player.respawnDelay,4,쓰러진 뒤 다시 일어나는 시간 (초)
+player.regenDelay,5,맞지 않고 이 시간이 지나면 체력이 찬다 (초)
+player.regenPerSec,10,초당 회복량
+player.attackMoveFactor,0.45,공격 중 이동 속도 배율
+player.inputBuffer,0.25,공격 버튼을 미리 눌러도 인정하는 시간 (초)
+physics.gravity,22,중력
+physics.enemyBounce,0.45,날아간 적이 튕기는 정도 (0~1)
+physics.enemyFriction,0.6,날아간 적이 바닥에서 미끄러지는 정도. 클수록 빨리 멈춘다
+launch.minSpeed,3,이보다 약한 힘에는 날아가지 않고 휘청인다
+launch.recoverSpeed,1.4,이보다 느려지면 일어난다
+launch.recoverMinTime,0.55,날아간 뒤 최소 이 시간은 구른다 (초)
+launch.maxTime,3.5,최대로 구르는 시간 (초)
+launch.getUpTime,0.5,일어나는 데 걸리는 시간 (초)
+launch.spin,9,날아갈 때 도는 속도
+launch.staggerTime,0.25,휘청이는 시간 (초)
+push.decay,4,바람에 밀린 속도가 줄어드는 빠르기
+impact.minSpeed,5,이보다 세게 벽에 부딪히면 피해를 받는다
+impact.damagePerSpeed,3,충돌 속도 1당 피해
+impact.maxDamage,45,벽 충돌 최대 피해
+impact.cooldown,0.3,벽 충돌 피해 간격 (초)
+bowling.minSpeed,5,이보다 빠르게 날아가면 다른 적을 넘어뜨린다
+bowling.transfer,0.6,부딪힌 적에게 넘겨주는 속도 비율
+bowling.damage,12,날아온 적에게 맞은 피해
+status.wetShockMultiplier,2,젖은 적이 전기에 받는 피해 배율
+combo.window,6,이 시간 안에 맞은 것을 콤보로 센다 (초)
+combo.bonusPerSource,0.5,콤보 1단계마다 늘어나는 돈 비율
+homerun.bonusCoins,30,맵 밖으로 날려 버리면 더 받는 돈
+enemy.corpseTime,0.9,쓰러진 적이 사라지는 시간 (초)
+enemy.laneSpread,0.65,적이 길에서 옆으로 퍼지는 폭 (m)
+core.reachRadius,2.1,적이 지킬 곳에 닿았다고 보는 거리 (m)
+build.range,16,설치할 수 있는 거리 (m)
+build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
+build.sellRefundCombat,0.5,전투 중에 팔 때 돌려받는 비율
+wave.breakSeconds,15,웨이브 사이 준비 시간 (초)
+camera.distance,3.6,카메라 거리 (m)
+camera.height,2.5,카메라가 바라보는 높이 (m)
+camera.shoulder,0.9,루를 화면 왼쪽으로 비키는 거리 (m)
+camera.fov,64,시야각
+camera.sensitivity,0.0022,마우스 감도
+camera.minPitch,-0.55,올려다보는 한계 (라디안)
+camera.maxPitch,1.05,내려다보는 한계 (라디안)
+camera.startPitch,0.32,시작 각도 (라디안)
+camera.radius,0.32,카메라의 부피. 클수록 벽에서 멀리 떨어진다 (m)
+camera.whisker,0.38,벽을 미리 살피는 좌우 각도 (라디안)
+camera.pullIn,9,벽이 다가올 때 미리 당겨지는 빠르기
+camera.release,3,막힘이 풀렸을 때 물러나는 빠르기
+camera.lift,0.55,바짝 당겨졌을 때 위로 올라가 어깨 너머로 보는 높이 (m)
+camera.fadeStart,1.7,루가 이보다 가까우면 옅어지기 시작한다 (m)
+camera.fadeEnd,0.7,루가 이보다 가까우면 보이지 않는다 (m)
+balloon.speed,13,물풍선 속도
+balloon.splashRadius,2.2,물풍선이 터지는 범위 (m)
+junk.count,6,떨어지는 잡동사니 개수

@@ -1,0 +1,7 @@
+﻿id,name,surface,cost,trigger,cooldown,windup,activeTime,zoneWidth,zoneLength,zoneHeight,mountHeight,effects,damage,element,launchForward,launchUp,push,stun,slow,slowTime,wetTime,description
+spring_cushion,스프링 쿠션,floor,200,zone,3.5,0,0,1.8,1.8,1.2,0,launch,0,,14,9,0,0,1,0,0,밟은 적을 화살표 방향으로 튕겨 날린다
+lego_field,레고 밭,floor,175,zone,0.5,0,0,2,2,0.8,0,damage;slow,10,,0,0,0,0,0.5,0.7,0,밟는 동안 계속 아프고 느려진다
+fan,선풍기,wall,225,zone,2.2,0.2,2.4,2.4,9,3,1.1,push,0,,0,0,34,0,1,0,0,앞에 있는 적을 멀리 밀어낸다
+bug_zapper,전기 파리채,wall,300,zone,2.6,0.12,0,2.4,4,2.6,1.6,damage;stun,55,shock,0,0,0,0.9,1,0,0,내리치며 감전시킨다. 젖은 적은 2배 피해
+junk_box,잡동사니 상자,ceiling,275,zone,4.2,0.4,0,3.2,3.2,9,0,damage;stun;debris,75,,0,0,0,1.2,1,0,0,천장에서 잡동사니를 쏟아 여럿을 기절시킨다
+balloon_launcher,물풍선 발사대,object,300,turret,1.5,0,0,0,13,0,2.3,balloon,14,water,3.5,0,0,0,1,0,6,나무나 책장에서 알아서 쏜다. 맞은 적은 젖는다
