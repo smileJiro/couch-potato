@@ -37,6 +37,7 @@ enemy.corpseTime,0.9,쓰러진 적이 사라지는 시간 (초)
 enemy.laneSpread,0.65,적이 길에서 옆으로 퍼지는 폭 (m)
 core.reachRadius,2.1,적이 지킬 곳에 닿았다고 보는 거리 (m)
 build.range,16,설치할 수 있는 거리 (m)
+build.arrowLength,4,설치할 때 튕겨 나갈 방향을 보여 주는 화살표 길이 (m)
 build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
 build.sellRefundCombat,0.5,전투 중에 팔 때 돌려받는 비율
 wave.breakSeconds,15,웨이브 사이 준비 시간 (초)
