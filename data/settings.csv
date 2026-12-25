@@ -58,3 +58,10 @@ camera.fadeEnd,0.7,루가 이보다 가까우면 보이지 않는다 (m)
 balloon.speed,13,물풍선 속도
 balloon.splashRadius,2.2,물풍선이 터지는 범위 (m)
 junk.count,6,떨어지는 잡동사니 개수
+intro.shoutTime,1.1,시작 컷씬: 루가 놀라는 시간 (초)
+intro.runTime,2.8,시작 컷씬: 사촌들이 뛰어 들어오는 시간 (초)
+intro.settleTime,0.5,시작 컷씬: 평소 화면으로 돌아오는 시간 (초)
+intro.settleFov,22,시작 컷씬: 돌아올 때 넓어지는 시야각
+intro.runSpeed,6,시작 컷씬: 사촌들이 뛰는 속도 (m/초)
+intro.outside,4,시작 컷씬: 입구 밖 이만큼 떨어진 곳에서 출발 (m)
+intro.stride,17,시작 컷씬: 발을 구르는 빠르기
