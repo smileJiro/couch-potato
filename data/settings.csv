@@ -23,7 +23,10 @@ charge.radius,3.8,회전 공격이 닿는 거리 (m)
 charge.windup,0.07,놓은 뒤 때리기까지 (초)
 charge.spinTime,0.42,도는 시간 (초)
 charge.moveFactor,0.5,모으는 동안 이동 속도 배율
-grab.range,2.6,Q를 눌렀을 때 붙일 수 있는 거리 (m). 괴물 몸 가장자리까지 잰다
+grab.windup,0.17,Q를 누르고 뚫어뻥이 닿기까지 걸리는 시간 (초). 뒤로 당겼다가 내지른다
+grab.recover,0.3,찌르고 나서 자세를 되찾는 시간 (초)
+grab.lunge,5,찌르며 앞으로 내딛는 힘 (m/s)
+grab.range,3,Q를 눌렀을 때 붙일 수 있는 거리 (m). 괴물 몸 가장자리까지 잰다
 grab.pullTime,0.16,뚫어뻥 끝까지 끌려오는 시간 (초)
 grab.holdDistance,1.45,들고 있을 때 루와 뚫어뻥 끝 사이 거리 (m)
 grab.holdSide,0.3,오른쪽으로 비켜 드는 거리 (m)
