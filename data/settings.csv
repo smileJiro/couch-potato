@@ -11,6 +11,18 @@ player.regenDelay,5,맞지 않고 이 시간이 지나면 체력이 찬다 (초)
 player.regenPerSec,10,초당 회복량
 player.attackMoveFactor,0.45,공격 중 이동 속도 배율
 player.inputBuffer,0.25,공격 버튼을 미리 눌러도 인정하는 시간 (초)
+charge.time,2,끝까지 모으는 데 걸리는 시간 (초)
+charge.minTime,0.15,이보다 짧게 누르면 공격하지 않는다 (초)
+charge.powerMin,5,막 모으기 시작했을 때 미는 속도 (m/s). 시간에 정비례해 powerMax까지 커진다
+charge.powerMax,15,끝까지 모았을 때 미는 속도 (m/s). 여기에 maxBonus가 곱해진다
+charge.damageMin,8,막 모으기 시작했을 때 피해
+charge.damageMax,24,끝까지 모았을 때 피해. 여기에 maxBonus가 곱해진다
+charge.maxBonus,1.4,끝까지 모았을 때만 미는 힘과 피해에 곱하는 추가 배율
+charge.lift,0.42,미는 속도 중 위로 띄우는 비율
+charge.radius,3.8,회전 공격이 닿는 거리 (m)
+charge.windup,0.07,놓은 뒤 때리기까지 (초)
+charge.spinTime,0.42,도는 시간 (초)
+charge.moveFactor,0.5,모으는 동안 이동 속도 배율
 physics.gravity,22,중력
 physics.enemyBounce,0.45,날아간 적이 튕기는 정도 (0~1)
 physics.enemyFriction,0.6,날아간 적이 바닥에서 미끄러지는 정도. 클수록 빨리 멈춘다
@@ -37,6 +49,7 @@ enemy.corpseTime,0.9,쓰러진 적이 사라지는 시간 (초)
 enemy.laneSpread,0.65,적이 길에서 옆으로 퍼지는 폭 (m)
 enemy.lanes,5,적이 길목에서 나눠 걷는 줄 수. 1이면 모두 가운데로 간다
 core.reachRadius,2.1,적이 지킬 곳에 닿았다고 보는 거리 (m)
+core.alertRadius,13,괴물이 이 거리 안에 오면 지킬 곳이 붉게 뛴다 (m)
 build.range,16,설치할 수 있는 거리 (m)
 build.arrowLength,4,설치할 때 튕겨 나갈 방향을 보여 주는 화살표 길이 (m)
 build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
