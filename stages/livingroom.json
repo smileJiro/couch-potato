@@ -1,6 +1,6 @@
 {
   "id": "livingroom", "name": "거실", "subtitle": "소파만은 절대 못 내줘", "theme": "livingroom",
-  "coreName": "소파", "coreModel": "couch", "coreHp": 20, "startCoins": 1800,
+  "coreName": "소파", "coreModel": "couch", "coreHp": 10, "startCoins": 1800,
   "intro": ["으악!", "사촌 동생이 우리 집에 놀러 왔다!"],
   "entrances": { "A": "현관", "B": "베란다", "C": "부엌" },
   "tileSize": 2, "wallHeight": 5, "fenceHeight": 1.5, "ceilingHeight": 5, "doorHeight": 3.4, "fullCeiling": true,
