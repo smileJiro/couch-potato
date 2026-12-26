@@ -2,6 +2,7 @@
   "id": "yard", "name": "마당", "subtitle": "낮잠 시간에 쳐들어온 사촌들", "theme": "yard",
   "coreName": "해먹", "coreModel": "hammock", "coreHp": 20, "startCoins": 1600,
   "intro": ["으악!", "사촌 동생이 우리 집에 놀러 왔다!"],
+  "entrances": { "A": "왼쪽 대문", "B": "오른쪽 대문" },
   "tileSize": 2, "wallHeight": 3, "fenceHeight": 1.5, "ceilingHeight": 4.4, "doorHeight": 3.2, "fullCeiling": false,
   "map": [
     "FFFSSFFFFFFFFFZZFFF",

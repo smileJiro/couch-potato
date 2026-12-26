@@ -35,12 +35,14 @@ combo.bonusPerSource,0.5,콤보 1단계마다 늘어나는 돈 비율
 homerun.bonusCoins,30,맵 밖으로 날려 버리면 더 받는 돈
 enemy.corpseTime,0.9,쓰러진 적이 사라지는 시간 (초)
 enemy.laneSpread,0.65,적이 길에서 옆으로 퍼지는 폭 (m)
+enemy.lanes,5,적이 길목에서 나눠 걷는 줄 수. 1이면 모두 가운데로 간다
 core.reachRadius,2.1,적이 지킬 곳에 닿았다고 보는 거리 (m)
 build.range,16,설치할 수 있는 거리 (m)
 build.arrowLength,4,설치할 때 튕겨 나갈 방향을 보여 주는 화살표 길이 (m)
 build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
 build.sellRefundCombat,0.5,전투 중에 팔 때 돌려받는 비율
 wave.breakSeconds,15,웨이브 사이 준비 시간 (초)
+wave.earlyBonus,5,G로 일찍 시작하면 남은 1초마다 받는 돈
 camera.distance,3.6,카메라 거리 (m)
 camera.height,2.5,카메라가 바라보는 높이 (m)
 camera.shoulder,0.9,루를 화면 왼쪽으로 비키는 거리 (m)
@@ -56,6 +58,9 @@ camera.release,3,막힘이 풀렸을 때 물러나는 빠르기
 camera.lift,0.55,바짝 당겨졌을 때 위로 올라가 어깨 너머로 보는 높이 (m)
 camera.fadeStart,1.7,루가 이보다 가까우면 옅어지기 시작한다 (m)
 camera.fadeEnd,0.7,루가 이보다 가까우면 보이지 않는다 (m)
+camera.lookAhead,0.25,달리는 방향으로 이 시간만큼 앞을 미리 살핀다 (초)
+camera.trapFadeNear,0.9,함정이 카메라와 이보다 가까우면 가장 옅다 (m)
+camera.trapFadeFar,2,함정이 카메라와 이보다 가까우면 옅어지기 시작한다 (m)
 balloon.speed,13,물풍선 속도
 balloon.splashRadius,2.2,물풍선이 터지는 범위 (m)
 junk.count,6,떨어지는 잡동사니 개수
