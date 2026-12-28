@@ -1,0 +1,13 @@
+﻿id,map,phase,title,subtitle,startCoins,traps,weapons
+livingroom_1,livingroom,1,거실 1,소파만은 절대 못 내줘,1300,lego_field;spring_cushion;bug_zapper;junk_box;fan;balloon_launcher,plunger;water_gun
+livingroom_2,livingroom,2,거실 2,서재로도 새어 들어온다,2000,lego_field;bug_zapper;junk_box;dart_turret;balloon_launcher;sticky_mat;vacuum_cleaner;spring_cushion,plunger;water_gun
+livingroom_3,livingroom,3,거실 3,소파 밑의 폭군이 깨어났다,2200,lego_field;bug_zapper;junk_box;vacuum_cleaner;balloon_launcher;paint_bucket;dart_turret;parcel_wall,plunger;water_gun
+yard_1,yard,1,마당 1,낮잠 시간에 쳐들어온 사촌들,1800,lego_field;clothesline;bug_zapper;junk_box;spring_cushion;balloon_launcher;dart_turret;sticky_mat,plunger;water_gun
+yard_2,yard,2,마당 2,텃밭 문까지 활짝 열렸다,2000,lego_field;clothesline;bug_zapper;junk_box;dart_turret;cardboard_lou;parcel_wall;paint_bucket,plunger;water_gun
+yard_3,yard,3,마당 3,잔디깎이가 저 혼자 부릉거린다,2200,lego_field;clothesline;bug_zapper;junk_box;dart_turret;beehive;parcel_wall;paint_bucket,plunger;water_gun
+kitchen_1,kitchen,1,부엌 1,야식 라면이 막 끓기 시작했다,2000,lego_field;clothesline;bug_zapper;junk_box;dart_turret;beehive;balloon_launcher;parcel_wall,plunger;water_gun
+kitchen_2,kitchen,2,부엌 2,배식 셔터가 활짝 올라갔다,2200,lego_field;clothesline;bug_zapper;junk_box;dart_turret;toaster;cola_fountain;parcel_wall,plunger;water_gun
+kitchen_3,kitchen,3,부엌 3,냉장고가 제 발로 걸어온다,2400,lego_field;bug_zapper;junk_box;toaster;cola_fountain;dart_turret;beehive;parcel_wall,plunger;water_gun
+lou_room_1,lou_room,1,루의 방 1,난간 너머로 떨어뜨려라,2200,spring_cushion;fan;lego_field;clothesline;bug_zapper;junk_box;dart_turret;paint_bucket,plunger;water_gun
+lou_room_2,lou_room,2,루의 방 2,발코니로도 기어 올라온다,2400,spring_cushion;parcel_wall;lego_field;clothesline;bug_zapper;junk_box;dart_turret;paint_bucket,plunger;water_gun
+lou_room_3,lou_room,3,루의 방 3,사촌들의 마지막 총공격,2600,parcel_wall;spring_cushion;lego_field;bug_zapper;junk_box;dart_turret;balloon_launcher;paint_bucket,plunger;water_gun

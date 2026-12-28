@@ -11,29 +11,13 @@ player.regenDelay,5,맞지 않고 이 시간이 지나면 체력이 찬다 (초)
 player.regenPerSec,10,초당 회복량
 player.attackMoveFactor,0.45,공격 중 이동 속도 배율
 player.inputBuffer,0.25,공격 버튼을 미리 눌러도 인정하는 시간 (초)
-charge.time,2,끝까지 모으는 데 걸리는 시간 (초)
-charge.minTime,0.15,이보다 짧게 누르면 공격하지 않는다 (초)
-charge.powerMin,5,막 모으기 시작했을 때 미는 속도 (m/s). 시간에 정비례해 powerMax까지 커진다
-charge.powerMax,15,끝까지 모았을 때 미는 속도 (m/s). 여기에 maxBonus가 곱해진다
-charge.damageMin,8,막 모으기 시작했을 때 피해
-charge.damageMax,24,끝까지 모았을 때 피해. 여기에 maxBonus가 곱해진다
-charge.maxBonus,1.4,끝까지 모았을 때만 미는 힘과 피해에 곱하는 추가 배율
-charge.lift,0.42,미는 속도 중 위로 띄우는 비율
-charge.radius,3.8,회전 공격이 닿는 거리 (m)
-charge.windup,0.07,놓은 뒤 때리기까지 (초)
-charge.spinTime,0.42,도는 시간 (초)
-charge.moveFactor,0.5,모으는 동안 이동 속도 배율
-grab.windup,0.17,Q를 누르고 뚫어뻥이 닿기까지 걸리는 시간 (초). 뒤로 당겼다가 내지른다
-grab.recover,0.3,찌르고 나서 자세를 되찾는 시간 (초)
-grab.lunge,5,찌르며 앞으로 내딛는 힘 (m/s)
-grab.range,3,Q를 눌렀을 때 붙일 수 있는 거리 (m). 괴물 몸 가장자리까지 잰다
-grab.pullTime,0.16,뚫어뻥 끝까지 끌려오는 시간 (초)
-grab.holdDistance,1.45,들고 있을 때 루와 뚫어뻥 끝 사이 거리 (m)
-grab.holdSide,0.3,오른쪽으로 비켜 드는 거리 (m)
-grab.holdHeight,1.3,들고 있는 높이 (m)
-grab.dropGap,0.35,내려놓을 때 루와 띄우는 거리 (m)
-grab.slowPerMass,0.05,괴물 무게 1마다 느려지는 비율
-grab.minMoveFactor,0.5,무거운 괴물을 들어도 이보다 느려지지 않는다
+weapon.swapDelay,0.25,무기를 바꾼 뒤 공격하지 못하는 시간 (초). 앞 무기의 남은 빈틈이 더 길면 그만큼 기다린다
+aim.assist,1.5,조준점에서 이 각도 안에 있는 적에게 맞는다 (도)
+aim.height,1.15,총구가 있는 높이 (m)
+aim.forward,0.8,총구가 몸 앞으로 나온 거리 (m)
+aim.side,0.2,총구가 오른쪽으로 비킨 거리 (m)
+aim.minDistance,3,조준점이 이보다 가까우면 이만큼 앞을 겨눈다 (m). 바로 옆 벽을 스칠 때 줄기가 꺾이지 않는다
+aim.blockedGap,0.7,겨눈 곳보다 이만큼 앞에서 막히면 조준점이 회색이 된다 (m)
 physics.gravity,22,중력
 physics.enemyBounce,0.45,날아간 적이 튕기는 정도 (0~1)
 physics.enemyFriction,0.6,날아간 적이 바닥에서 미끄러지는 정도. 클수록 빨리 멈춘다
@@ -45,6 +29,15 @@ launch.getUpTime,0.5,일어나는 데 걸리는 시간 (초)
 launch.spin,9,날아갈 때 도는 속도
 launch.staggerTime,0.25,휘청이는 시간 (초)
 push.decay,4,바람에 밀린 속도가 줄어드는 빠르기
+wind.holdTime,2.6,선풍기와 청소기가 적을 걷지 못하게 붙들 수 있는 시간 (초). 여러 개가 번갈아 붙들어도 합쳐서 센다
+wind.freeTime,5,그만큼 붙들린 적이 바람 속에서도 걷는 시간 (초). 이만큼 바람을 안 맞아도 처음부터 다시 센다
+wind.giveUpTime,10,나아가지 못한 채 맞은 바람이 모두 이만큼 되면 그 적에게는 바람이 듣지 않는다 (초). 선풍기가 엇갈려 불어도 영영 맴돌지 않게 한다
+wind.passTiles,5,적이 전에 닿은 곳보다 지킬 곳에 이 칸 수만큼 더 다가가면 다시 바람을 맞고 처음부터 센다
+fall.minHeight,3,이보다 높은 데서 떨어진 적은 피해를 받는다 (m). 디디던 바닥에서 내려앉은 바닥까지를 잰다
+fall.damagePerMeter,12,떨어진 높이 1m당 피해
+terrain.wetTime,6,얕은 물을 밟은 적이 젖어 있는 시간 (초)
+terrain.waterSlow,0.85,얕은 물에서 걷는 속도 비율
+trampoline.clearance,2.4,방방이를 밟은 루가 도착할 바닥보다 이만큼 더 높이 튀어 오른다 (m). 난간보다 높아야 한다
 impact.minSpeed,5,이보다 세게 벽에 부딪히면 피해를 받는다
 impact.damagePerSpeed,3,충돌 속도 1당 피해
 impact.maxDamage,45,벽 충돌 최대 피해
@@ -52,16 +45,31 @@ impact.cooldown,0.3,벽 충돌 피해 간격 (초)
 bowling.minSpeed,5,이보다 빠르게 날아가면 다른 적을 넘어뜨린다
 bowling.transfer,0.6,부딪힌 적에게 넘겨주는 속도 비율
 bowling.damage,12,날아온 적에게 맞은 피해
+bubble.speed,2.4,비눗방울이 떠오르고 내려앉는 빠르기 (m/s)
+oil.bumpSpeed,0.5,기름에 미끄러지는 빠르기가 이 비율 밑으로 떨어지면 무엇에 막힌 것으로 본다
+oil.bumpGap,0.25,막힌 쪽으로 몸에서 이 거리 안에 벽이나 가구가 있으면 부딪힌 것이다 (m)
+oil.bumpHeight,0.4,벽이나 가구를 찾는 높이 (발밑부터 m). 낮은 가구보다 낮아야 한다
 status.wetShockMultiplier,2,젖은 적이 전기에 받는 피해 배율
 combo.window,6,이 시간 안에 맞은 것을 콤보로 센다 (초)
 combo.bonusPerSource,0.5,콤보 1단계마다 늘어나는 돈 비율
 homerun.bonusCoins,30,맵 밖으로 날려 버리면 더 받는 돈
+enemy.heavyResist,0.5,밀림 저항(launchResist)이 이보다 크거나 같은 적은 루가 몸으로 밀 수 없다
 enemy.corpseTime,0.9,쓰러진 적이 사라지는 시간 (초)
 enemy.laneSpread,0.65,적이 길에서 옆으로 퍼지는 폭 (m)
 enemy.lanes,5,적이 길목에서 나눠 걷는 줄 수. 1이면 모두 가운데로 간다
+enemy.fearSlack,3,겁먹은 적이 되돌아갈 때 이 칸 수까지는 지킬 곳에 가까워져도 된다. 모퉁이를 돌 때 필요하다
+enemy.lanePull,12,적이 길목에서 자기 줄을 지키려는 정도. 클수록 고르게 퍼지고 조금 돌아 걷는다. 갈림길은 바뀌지 않는다
+enemy.strayTiles,1.2,적이 함정의 바람에 가려던 칸에서 이 칸 수보다 멀리 떠밀리면 있는 자리에서 길과 줄을 새로 고른다
+enemy.decoyRange,8,싸우는 적이 루 대신 루 등신대를 노리는 거리 (m)
+enemy.decoyTime,8,적이 등신대를 이만큼 때리면 속은 것을 안다 (초). 하나를 부숴도 안다
+enemy.decoyRest,12,속은 것을 안 적이 모든 등신대를 무시하는 시간 (초). 짧으면 등신대 여럿에 붙들려 못 지나간다
 core.reachRadius,2.1,적이 지킬 곳에 닿았다고 보는 거리 (m)
 core.alertRadius,13,괴물이 이 거리 안에 오면 지킬 곳이 붉게 뛴다 (m)
 build.range,16,설치할 수 있는 거리 (m)
+build.mountGap,4,달 곳 함정(포탑처럼 책장이나 선반에 다는 것)끼리 떨어져야 하는 거리 (m)
+build.mountAngle,8,달 곳 함정을 조준점에서 이 각도 안에 있는 자리에 붙인다 (도)
+build.mountSnap,3.5,조준한 곳에서 옆으로 이 거리 안에 있는 자리에도 붙인다 (m)
+build.shelfHeight,2.3,벽 선반의 높이 (m)
 build.arrowLength,4,설치할 때 튕겨 나갈 방향을 보여 주는 화살표 길이 (m)
 build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
 build.sellRefundCombat,0.5,전투 중에 팔 때 돌려받는 비율
@@ -71,7 +79,9 @@ camera.distance,3.6,카메라 거리 (m)
 camera.height,2.5,카메라가 바라보는 높이 (m)
 camera.shoulder,0.9,루를 화면 왼쪽으로 비키는 거리 (m)
 camera.fov,64,시야각
-camera.sensitivity,0.0022,마우스 감도
+camera.aimFov,50,원거리 무기로 모을 때 좁아지는 시야각
+camera.aimZoom,8,시야각이 좁아지고 돌아오는 빠르기
+camera.sensitivity,0.0012,마우스를 1픽셀 움직이면 도는 각도(라디안). 화면의 마우스 감도 100%일 때
 camera.minPitch,-0.55,올려다보는 한계 (라디안)
 camera.maxPitch,1.05,내려다보는 한계 (라디안)
 camera.startPitch,0.32,시작 각도 (라디안)
@@ -80,14 +90,23 @@ camera.whisker,0.38,벽을 미리 살피는 좌우 각도 (라디안)
 camera.pullIn,9,벽이 다가올 때 미리 당겨지는 빠르기
 camera.release,3,막힘이 풀렸을 때 물러나는 빠르기
 camera.lift,0.55,바짝 당겨졌을 때 위로 올라가 어깨 너머로 보는 높이 (m)
+camera.floorFollow,8,카메라가 루가 선 바닥의 높이를 따라 오르내리는 빠르기
+camera.lowRoom,1.2,바라보는 높이에서 천장까지 이만큼도 안 남으면 낮은 천장으로 보고 카메라가 천장을 따라 수평으로 물러난다 (m)
+camera.lowRamp,0.8,낮은 천장에서 1m 떨어질 때마다 카메라가 더 올라갈 수 있는 높이 (m)
+camera.duckSpeed,12,낮은 천장에 맞춰 카메라가 낮아지고 높아지는 가장 빠른 빠르기 (m/초)
 camera.fadeStart,1.7,루가 이보다 가까우면 옅어지기 시작한다 (m)
 camera.fadeEnd,0.7,루가 이보다 가까우면 보이지 않는다 (m)
 camera.lookAhead,0.25,달리는 방향으로 이 시간만큼 앞을 미리 살핀다 (초)
+camera.bodyFadeRadius,0.9,반지름이 이보다 크거나 같은 적은 카메라와 루 사이에 끼면 비쳐 보인다 (m)
 camera.trapFadeNear,0.9,함정이 카메라와 이보다 가까우면 가장 옅다 (m)
 camera.trapFadeFar,2,함정이 카메라와 이보다 가까우면 옅어지기 시작한다 (m)
 balloon.speed,13,물풍선 속도
 balloon.splashRadius,2.2,물풍선이 터지는 범위 (m)
 junk.count,6,떨어지는 잡동사니 개수
+trap.repairTime,15,고장 난 함정이 저절로 고쳐지는 시간 (초)
+trap.repairRange,3,루가 이 거리 안에서 치거나 쏘면 고장 난 함정이 고쳐진다 (m)
+boss.entranceTime,3,보스가 등장하는 컷씬의 길이 (초). 그동안 적과 시간이 멈춘다
+boss.entranceSkip,2,보스가 등장하는 컷씬을 이때부터 건너뛸 수 있다 (초). 싸우던 손이 누른 키에 끝나지 않게 이름이 뜬 뒤로 둔다
 intro.shoutTime,1.1,시작 컷씬: 루가 놀라는 시간 (초)
 intro.runTime,2.8,시작 컷씬: 사촌들이 뛰어 들어오는 시간 (초)
 intro.settleTime,0.5,시작 컷씬: 평소 화면으로 돌아오는 시간 (초)
@@ -95,3 +114,11 @@ intro.settleFov,22,시작 컷씬: 돌아올 때 넓어지는 시야각
 intro.runSpeed,6,시작 컷씬: 사촌들이 뛰는 속도 (m/초)
 intro.outside,4,시작 컷씬: 입구 밖 이만큼 떨어진 곳에서 출발 (m)
 intro.stride,17,시작 컷씬: 발을 구르는 빠르기
+loadout.weapons,2,한 판에 가져가는 무기 수
+loadout.traps,8,한 판에 가져가는 함정 종류 수
+music.crowd,12,맵에 나와 있는 적이 이보다 많거나 같으면 음악이 조인다 (마리)
+music.lowCore,0.4,지킬 곳에 남은 체력의 몫이 이보다 적거나 같으면 음악이 조인다 (0~1)
+music.hold,5,음악의 긴장을 늦추기 전에 기다리는 시간 (초). 짧으면 악단이 들락거린다
+music.hurry,7,다음 웨이브까지 이만큼 남으면 준비 음악에 재촉하는 소리가 들어온다 (초)
+music.bossSecond,0.65,보스의 체력이 이 몫까지 줄면 음악이 둘째 단계로 간다 (0~1)
+music.bossThird,0.3,보스의 체력이 이 몫까지 줄면 음악이 셋째 단계로 간다 (0~1)

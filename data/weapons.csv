@@ -1,0 +1,6 @@
+﻿id,name,model,attack,combo,charge,chargeName,skill,description
+plunger,뚫어뻥,plunger,combo,plunger,spin,회전 강타,suction,붙였다 떼는 만능 도구
+water_gun,물총,water_gun,stream,,jet,물대포,puddle,페트병을 테이프로 감아 붙인 물총. 멀리서 적셔 함정과 잇는다
+frying_pan,프라이팬,frying_pan,combo,frying_pan,slam,내려찍기,parry,할머니가 물려준 무쇠 팬. 무겁고 느리지만 한 방이 크고 날아온 것을 돌려준다
+slingshot,새총,slingshot,pellet,,marble,왕구슬,snack,고무장갑을 잘라 만든 새총. 멀리서 한 마리씩 골라 잡고 머리를 맞히면 두 배로 아프다
+broom,빗자루,broom,sweep,broom,gust,먼지바람,shove,현관에서 쓰던 빗자루. 아프지는 않지만 넓게 쓸어 난간과 울타리 밖으로 밀어낸다

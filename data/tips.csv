@@ -1,0 +1,32 @@
+﻿id,when,target,stage,wave,until,count,range,seconds,text
+mount,selected,object,,0,place,1,0,0,"빛나는 자리에 달아요. 책장, 선반, 가구 위에도 돼요"
+parcel_wall,selected,parcel_wall,,0,place,1,0,0,길을 막으면 적이 돌아가요. 새 화살표를 보세요
+broken,broken,,,0,repair,1,0,0,고장 난 함정은 가까이 가서 한 대 치면 고쳐져요
+wet_shock,wet_before,bug_zapper,,0,,0,0,3,젖은 적은 전기가 두 배!
+dust_king,alive,dust_king,,0,,0,0,6,"먼지 대왕: 물에 젖으면 구르지도, 털뭉치를 먹지도 못해요"
+mower,alive,mower,,0,,0,0,6,"폭주 잔디깎이: 벽이나 나무를 등지고 피하세요. 들이받으면 크게 다치고 멈춰요"
+paper_plane,alive,paper_plane,,0,fell,1,0,12,"종이비행기: 바닥 함정은 안 닿아요. 적셔서 떨어뜨리세요"
+closet_ghost,alive,closet_ghost,,0,,0,0,5,"옷장 유령: 멀리서는 안 보여요. 발자국 앞에 물을 쏘아 적시세요"
+pot_knight,alive,pot_knight,,0,,0,0,5,"냄비 기사: 앞에서 치면 막아요. 흡착으로 뚜껑을 벗기세요"
+pudding,alive,pudding,,0,,0,0,5,"푸딩: 큰 한 방은 안 통해요. 레고 밭과 물총으로 여러 번 때리세요"
+windup_mouse,alive,windup_mouse,,0,,0,0,4,"태엽 쥐: 아주 빨라요. 멈춰서 태엽을 감을 때 치면 두 배로 아파요"
+hammer_mole,alive,hammer_mole,,0,,0,0,4,"뿅망치 두더지: 함정을 고장 내요. 겨누는 동안 뒤에서 치세요"
+cymbal_monkey,alive,cymbal_monkey,,0,,0,0,4,"심벌즈 원숭이: 둘레의 적을 빠르게 하고 풀어 줘요. 흡착으로 꺼내세요"
+pea_soldier,alive,pea_soldier,,0,,0,0,4,"콩알탄 병정: 멀리서 콩을 쏴요. 바짝 붙으면 못 쏘고 물러나요"
+block_golem,alive,block_golem,,0,,0,0,4,"블록 골렘: 잘 안 밀려요. 물에 적신 뒤 전기 파리채로 치세요"
+fluff_big,alive,fluff_big,,0,,0,0,4,"왕 털뭉치: 가까이 가면 덤벼요. 잡동사니 상자 밑으로 데려가세요"
+fluff_small,alive,fluff_small,,0,,0,0,4,"꼬마 털뭉치: 약하지만 떼로 와요. 쿠션으로 날려 버리세요"
+grab,near,fluff_big,,0,drop,1,6,10,[Q] 큰 괴물을 붙여서 함정 앞에 내려놓으세요
+fight,fight,,,1,attack;charge,1,0,20,"클릭으로 공격하고, 우클릭을 꾹 눌렀다 떼면 크게 한 방!"
+rug,rug,choke,,0,,0,2,3,좁은 길에 놓으면 모두 밟고 지나가요
+homerun,rug,drop,yard_1,0,,0,2,4,"여기서 울타리 너머로 날리면 홈런! 한 방에 끝나요"
+pond,rug,water,yard_1,0,,0,2,4,"연못을 지난 적은 흠뻑 젖어요. 나온 자리에 전기를 놓으면 두 배!"
+counter,prepare,,kitchen_1,1,,0,0,6,적은 조리대를 못 넘어요. [스페이스]로 뛰어넘어 골목 사이를 가로지르세요
+shutter,prepare,,kitchen_2,1,,0,0,6,배식 셔터가 올라가 적이 지름길로 와요. 새 화살표를 보세요
+alley,rug,fork,kitchen_1,0,,0,2,6,노란 칸을 상자 벽으로 모두 막으면 적이 옆 골목으로 돌아가요
+sink,rug,water,kitchen_1,0,,0,2,4,"넘친 물을 밟은 적은 흠뻑 젖어요. 물 위에 전기를 놓으면 두 배!"
+fall,rug,drop,lou_room_1,0,,0,2,5,"여기서 난간 너머로 떨어뜨리면 1층부터 다시 걸어와요. 높아서 아프기까지!"
+pad,prepare,,lou_room_1,1,,0,0,9,"1층의 이불과 쿠션 더미를 밟으면 2층으로 튀어 올라요. 난간에서 뛰어내려도 안 다쳐요"
+place,prepare,,livingroom_1,1,place,2,0,0,괴물이 {core}까지 오면 안 돼요. {traps} 함정을 고르고 클릭해서 놓으세요
+ready,prepare,,livingroom_1,1,start,1,0,0,함정을 더 놓아도 돼요. 다 됐으면 [G] 시작!
+swap,prepare,,livingroom_1,3,swap,1,0,0,[E] {swap} 꺼내 보세요
