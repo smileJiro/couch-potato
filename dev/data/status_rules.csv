@@ -1,0 +1,40 @@
+﻿id,on,with,do,value,description
+wet_no_burn,wet,burn,block,0,젖은 적에게는 불이 붙지 않는다. value는 젖음이 끝난 뒤에도 막는 시간 (초)
+burn_out,burn,wet,remove,0,불붙은 적이 젖으면 꺼진다
+wet_freeze,wet,cold,frozen,1,젖은 적은 냉기에 닿자마자 얼어붙는다
+burn_tick,burn,second,percent,3,한 단마다 1초에 최대 체력의 몇 %를 다치는지
+burn_boss,boss,burn,scale,0.1,보스에게는 화상 피해에 이만큼 곱한다
+burn_pilot,pilot,burn,scale,0.33,로봇 조종석은 로봇의 몸과 같은 빠르기로 탄다. 몸보다 체력이 작아 배율이 다르다. 없으면 전기 그릴 하나에 거의 끝난다
+oil_burn,oil,burn,stacks,3,기름 묻은 적에게 불이 붙으면 화상이 한 번에 이 단까지 오른다
+oil_fire,oil,fire,burn,3,기름 묻은 적이 불에 닿으면 곧바로 화상. value는 단
+burn_oil,burn,oil,burn,3,불붙은 적에게 기름이 묻어도 화상이 이 단까지 오른다
+oil_push,oil,push,distance,1.6,기름 묻은 적이 밀리는 거리 배율
+oil_launch,oil,launch,distance,1.6,기름 묻은 적이 날아가는 거리 배율
+oil_wall_down,oil,wall,down,1,미끄러지다 벽이나 가구에 닿으면 넘어진다
+oil_wall_hurt,oil,wall,hurt,20,미끄러지다 벽이나 가구에 닿았을 때의 피해
+frozen_launch,frozen,launch,break,0,날아가면 얼음이 깨진다
+frozen_wall,frozen,wall,break,0,날아가다 벽에 부딪히면 얼음이 깨진다
+frozen_fall,frozen,fall,break,0,날던 적이 얼어 바닥에 떨어지면 얼음이 깨진다
+frozen_hit,frozen,hit,break,50,한 번에 이보다 많이 맞으면 얼음이 깨진다
+frozen_power,frozen,break,scale,2,얼음을 깨뜨린 공격의 피해에 곱한다
+frozen_least,frozen,break,least,80,얼음을 깨뜨린 공격의 가장 작은 피해
+bubble_height,bubble,float,height,0.8,떠 있는 높이 (m). 천장이 낮으면 덜 뜬다
+bubble_push,bubble,push,resist,0,방울에 든 적이 밀릴 때의 밀림 저항
+bubble_launch,bubble,launch,resist,0,방울을 터뜨린 공격에 날아갈 때의 밀림 저항
+paint_hit,paint,hit,scale,1.3,페인트가 묻은 적이 받는 피해 배율
+covered_fire,covered,fire,burn,1,이불에 불이 닿으면 화상. value는 단
+covered_spread,covered,burn,spread,4,덮인 적에게 불이 닿으면 이 거리 안의 덮인 적에게 옮겨붙는다 (m)
+burn_covered,burn,covered,share,4,불붙은 적과 함께 덮이면 이 거리 안의 덮인 적에게 옮겨붙는다 (m)
+bees_tick,bees,second,hurt,9,1초마다의 피해
+bees_move,bees,died,pass,4,쓰러지면 이 거리 안에서 가장 가까운 적에게 남은 시간 그대로 옮겨 간다 (m)
+bees_out,bees,wet,remove,0,벌에 쏘이던 적이 젖으면 벌이 떨어진다
+wet_no_bees,wet,bees,block,0,젖은 적에게는 벌이 붙지 않는다
+down_again,down,down,block,1.5,넘어진 적은 일어나고 이 시간이 지나야 다시 넘어진다 (초)
+stuck_again,stuck,stuck,block,1.5,붙었던 적은 떨어지고 이 시간이 지나야 다시 붙는다 (초). 없으면 겹쳐 놓은 끈끈이가 번갈아 붙잡아 영영 못 지나간다
+slow_boss,boss,slow,scale,0.5,보스에게는 느려지는 정도에 이만큼 곱한다
+launch_boss,boss,launch,gauge,12,보스는 날아가지 않고 그로기 게이지가 이만큼 찬다
+mute_boss,boss,mute,block,0,보스에게는 상태로 걸리지 않는다. 준비하던 동작만 한 번 끊는다 (bosses.csv의 muteRest)
+bubble_again,bubble,bubble,block,1.5,방울에 들었던 적은 터지고 이 시간이 지나야 다시 든다 (초). 없으면 기계 여러 대가 번갈아 띄워 영영 못 지나간다
+frozen_again,frozen,frozen,block,1.5,얼었던 적은 녹고 이 시간이 지나야 다시 언다 (초). 없으면 냉장고 여러 대가 번갈아 얼려 영영 못 지나간다
+covered_again,covered,covered,block,1.5,덮였던 적은 벗고 이 시간이 지나야 다시 덮인다 (초). 없으면 이불 여러 장이 번갈아 덮어 영영 못 지나간다
+frozen_no_cover,frozen,covered,block,1.5,얼어 있거나 녹은 지 이 시간이 안 된 적은 덮이지 않는다 (초). 덮인 적을 이어서 얼릴 수는 있다. 없으면 냉장고와 이불이 번갈아 붙들어 영영 못 지나간다

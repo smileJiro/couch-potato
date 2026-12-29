@@ -1,0 +1,31 @@
+﻿id,name,surface,cost,trigger,cooldown,windup,activeTime,maxTargets,zoneWidth,zoneLength,zoneHeight,mountHeight,effects,damage,element,launchForward,launchUp,push,stun,slow,slowTime,wetTime,description,goodAgainst
+spring_cushion,스프링 쿠션,floor,200,zone,3.5,0,0,0,1.8,1.8,1.2,0,launch,0,,14,9,0,0,1,0,0,밟은 적을 화살표 방향으로 튕겨 날린다,fluff_small;windup_mouse
+lego_field,레고 밭,floor,175,zone,0.5,0,0,0,2,2,0.8,0,damage;slow,10,,0,0,0,0,0.5,0.7,0,밟는 동안 계속 아프고 느려진다,fluff_small;windup_mouse;pudding;closet_ghost
+fan,선풍기,wall,225,zone,2.2,0.2,2.4,0,2.4,9,3,1.1,push,0,,0,0,34,0,1,0,0,앞에 있는 적을 멀리 밀어낸다,paper_plane;fluff_small
+bug_zapper,전기 파리채,wall,300,zone,2.6,0.12,0,0,2.4,4,2.6,1.6,damage;stun,55,shock,0,0,0,0.9,1,0,0,내리치며 감전시킨다. 젖은 적은 2배 피해,block_golem;fluff_big;mower;robot
+junk_box,잡동사니 상자,ceiling,275,zone,4.2,0.4,0,0,3.2,3.2,9,0,damage;stun;debris,75,,0,0,0,1.2,1,0,0,천장에서 잡동사니를 쏟아 여럿을 기절시킨다,fluff_big;pot_knight;robot
+balloon_launcher,물풍선 발사대,object,300,turret,1.5,0,0,1,0,13,0,0,balloon,14,water,3.5,0,0,0,1,0,6,책장이나 가구 위에서 알아서 쏜다. 맞은 적은 젖는다,paper_plane;robot_cockpit
+sticky_mat,끈끈이 장판,floor,150,zone,5,0,1,3,2,2,0.8,0,stick,0,,0,0,0,0,1,0,0,밟은 적을 셋까지 붙잡는다. 붙은 적은 날아가지도 밀리지도 않는다,fluff_big;fluff_small;windup_mouse
+vacuum_cleaner,청소기,wall,250,zone,3.2,0.3,2.5,0,4,6,3.4,1.1,pull,0,,0,0,0,0,1,0,0,앞에 퍼진 적을 빨아들여 벽 앞 한곳에 모은다. 나는 적도 끌려 내려온다,fluff_small;dust_king
+paint_bucket,페인트 통,ceiling,200,zone,5.5,0.5,0,0,3,3,9,0,paint,0,,0,0,0,0,1,0,0,천장에서 페인트를 쏟는다. 페인트가 묻은 적은 무엇에 맞든 30% 더 아프다,dust_king;block_golem;closet_ghost
+dart_turret,장난감 총 포탑,object,300,turret,0.33,0,0,1,0,15,0,0,shot,4,,0,0,0,0,1,0,0,책장이나 가구 위에서 알아서 쏜다. 나는 적을 먼저 노린다,paper_plane;pea_soldier;robot_cockpit
+beehive,벌집,object,250,turret,9.5,0.5,0,3,0,9,0,0,bees,0,,0,0,0,0,1,0,0,가까운 적 셋에게 벌이 달라붙어 따라다닌다. 쓰러지면 옆의 적에게 옮겨 간다,fluff_big;cymbal_monkey;pudding
+parcel_wall,택배 상자 벽,floor,200,block,0,0,0,0,2,2,2,0,,0,,0,0,0,0,1,0,0,칸 하나를 막아 적을 다른 길로 돌려보낸다. 길을 모두 막을 수는 없다,
+cardboard_lou,루 등신대,floor,200,always,10,0,0,0,2,2,2,0,decoy,0,,0,0,0,0,1,0,0,싸우는 적이 루 대신 이것을 때린다. 부서져도 10초 뒤에 다시 선다,pea_soldier;fluff_big;hammer_mole;mower
+clothesline,빨랫줄,wall,175,span,7,0,0,8,0.4,12,1.4,1.25,trip,0,,0,0,0,0,1,0,0,맞은편 벽까지 줄을 맨다. 걸린 적은 넘어지고 빠를수록 더 아프다. 여덟이 걸리면 처졌다가 다시 팽팽해진다,fluff_small;windup_mouse
+mouse_trap,대왕 쥐덫,floor,225,zone,8,0,0,1,1.8,1.8,1,0,snap,260,,0,0,0,0,1,0,0,덩치 큰 적이 밟으면 콱 물어 크게 다치게 한다. 작은 적은 밟아도 터지지 않고 방패로도 막지 못한다,block_golem;hammer_mole;pot_knight
+piggy_bank,돼지 저금통,floor,150,always,0,0,0,0,8,8,4,0,savings,0,,0,0,0,0,1,0,0,가까이에서 쓰러진 적이 8코인을 더 준다. 겹쳐 놓아도 한 번만 받고 한 웨이브에 160코인까지 모은다,fluff_small;pudding
+speaker,스피커,wall,225,round,3.65,0.35,0,0,10,5,5,1.6,damage;mute,8,,0,0,0,0,1,0,0,빠앙 소리로 둘레의 적을 때리고 능력을 못 쓰게 한다. 나는 적은 떨어지고 보스는 준비하던 동작이 끊긴다,paper_plane;cymbal_monkey;pea_soldier;robot_cockpit
+bubble_machine,비눗방울 기계,wall,300,zone,5.7,0.3,0,1,5,5,3.4,1.5,bubble,0,,0,0,0,0,1,0,0,앞에서 가장 무거운 적 하나를 비눗방울에 가둔다. 그동안은 골렘도 선풍기와 쿠션에 훌쩍 날아간다,block_golem;pot_knight
+cooking_oil,식용유 웅덩이,floor,125,flammable,10,0,5,0,2.2,2.2,0.8,0,oil,25,fire,0,0,0,0,1,0,0,밟은 적이 미끄러져 꺾지 못하고 벽에 부딪혀 넘어진다. 불이 닿으면 불바다가 된다,fluff_big;windup_mouse;fluff_small;pot_knight
+electric_grill,전기 그릴,floor,250,zone,0.5,0,0,0,2,2,0.8,0,burn,0,,0,0,0,0,1,0,0,밟으면 화상이 세 단까지 오르고 내려온 뒤에도 탄다. 체력이 많을수록 아프다. 젖은 적에게는 안 통한다,block_golem;fluff_big;pudding;fridge
+cola_fountain,콜라 분수,floor,225,column,5.5,0.5,0.5,0,2.5,2.5,4.5,0,spout,30,water,0,14,0,0,1,0,6,밟거나 위로 지나가면 콜라가 솟구쳐 적시고 띄운다. 나는 적도 맞고 천장이 낮으면 머리를 찧는다,paper_plane;fluff_big;pot_knight;robot_cockpit
+toaster,토스터,wall,275,zone,2.6,0.4,0,0,1.2,16,2,1.1,toast,25,fire,0,0,0,0,1,0,0,불붙은 식빵을 곧게 쏜다. 줄지어 오는 적을 모두 뚫으며 한 번씩 태우고 바닥의 기름에 불을 붙인다,fluff_small;fluff_big;fridge
+treadmill,러닝머신,floor,250,zone,4,0,6,0,2,2,0.8,0,belt,0,,0,0,0,0,1,0,0,아무리 무거운 적도 화살표 쪽으로 되돌려 보낸다. 6초 돌고 4초 쉰다. 같은 적은 8초까지만 싣는다. 난간 쪽으로 돌리면 떨어뜨린다,block_golem;pudding;pot_knight
+mirror,전신 거울,wall,275,zone,5.65,0.35,0,5,4,4,3,1.2,scare,0,,0,0,0,0,1,0,0,제 모습에 놀란 적 다섯이 온 길로 달아나며 앞에 깔린 함정을 다시 지난다. 한번 놀란 적은 어느 거울에도 다시 놀라지 않고 옷장 유령은 비치지 않는다,block_golem;fluff_big
+falling_ladder,접이식 사다리,object,325,topple,13.5,0.5,0,0,2,6,3.2,0,damage;flatten;stun,160,,0,0,0,1.5,1,0,0,넷 이상 모이거나 골렘이나 보스가 오면 고른 방향으로 쓰러져 밑의 적을 모두 깔아뭉갠다. 빈 자리만큼만 펴진다,block_golem;fluff_big;robot
+power_strip,멀티탭,wall,200,always,0,0,0,0,10,5,3,1.1,power,0,,0,0,0,0,1,0,0,5m 안의 함정이 30% 빨리 다시 준비된다. 겹쳐 달아도 한 번만 통하고 벽 너머에는 닿지 않는다,
+mini_fridge,미니 냉장고,wall,275,zone,4.1,0.4,2,0,3,4,2.4,1.1,chill,0,cold,0,0,0,0,0.6,0.5,0,찬 바람으로 늦추고 계속 맞거나 젖은 적은 얼린다. 언 적을 쥐덫이나 쿠션이나 뚫어뻥으로 치면 깨지며 크게 다친다. 나는 적에게는 안 닿는다,pudding;block_golem;hammer_mole
+swing_lamp,흔들 전등,ceiling,300,swing,4.6,0.4,6,0,2.4,8,9,0,swat,40,,8,4,0,0,1,0,0,밑으로 지나가면 고른 방향으로 6초 동안 흔들리며 치고 밀쳐 낸다. 나는 적도 맞고 빛이 닿은 옷장 유령은 드러난다. 낮은 천장에서는 폭이 절반이다,paper_plane;closet_ghost;fluff_small
+blanket_drop,이불 투하,ceiling,250,zone,6.5,0.5,0,0,4,4,9,0,cover,0,,0,0,0,0,1,0,0,이불을 떨어뜨려 밑의 적을 모두 덮는다. 덮인 적은 못 쏘고 못 날고 못 숨는다. 토스터나 전기 그릴의 불이 옮겨붙는다,pea_soldier;paper_plane;closet_ghost;robot_cockpit
+robot_vacuum,로봇청소기,floor,300,patrol,0,0,0,0,1,6,1.2,0,bump,15,,0,0,0,0.8,0.5,2,0,화살표 쪽 6m를 쉬지 않고 오가며 부딪힌 적을 넘어뜨린다. 무거운 적은 느려진다. 지나온 기름이나 불을 4초 동안 묻히고 다닌다,fluff_small;fluff_big;pea_soldier

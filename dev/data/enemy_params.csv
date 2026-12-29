@@ -1,0 +1,188 @@
+﻿id,value,description
+paper_plane.fly.height,2.8,나는 높이 (m). 바닥에서 발밑까지
+paper_plane.fly.lowHeight,1.4,천장이 낮은 곳에서 나는 높이 (m)
+paper_plane.fly.climb,3.2,떠오르는 빠르기 (m/s)
+paper_plane.fly.sink,4.5,내려오는 빠르기 (m/s). 끌어내려질 때도 이 빠르기다
+paper_plane.fly.ease,9,나는 높이에 가까워질 때 느려지는 정도. 작을수록 천천히 다가간다
+paper_plane.fly.gap,0.2,"천장, 가구와 몸 사이에 두는 틈 (m)"
+paper_plane.fly.glide,5,가구 위에서 떨어질 때 가까운 바닥 쪽으로 미끄러지는 빠르기 (m/s)
+paper_plane.fly.restTime,3,떨어진 까닭이 사라진 뒤 다시 날기까지 걷는 시간 (초)
+paper_plane.fly.walkFactor,0.6,떨어져서 걸을 때 속도에 곱하는 값
+paper_plane.fly.stunFall,0.4,이보다 길게 기절하면 떨어진다 (초)
+paper_plane.fly.diveRange,6.5,지킬 곳이 이보다 가까우면 내리꽂힌다 (m)
+paper_plane.fly.diveHeight,1,내리꽂힐 때의 높이 (m)
+pea_soldier.shoot.range,11,루가 이 거리 안에 보이면 멈춰 서서 쏜다 (m)
+pea_soldier.shoot.interval,1.8,쏘고 나서 다시 쏠 때까지 (초). 겨누는 시간도 들어 있다
+pea_soldier.shoot.windup,0.8,겨누는 시간 (초)
+pea_soldier.shoot.damage,9,한 발의 피해
+pea_soldier.shoot.speed,15,콩알이 날아가는 속도 (m/s)
+pea_soldier.shoot.reach,16.5,콩알이 날아가는 거리 (m)
+pea_soldier.shoot.aimHeight,1,루의 발밑에서 이 높이를 겨눈다 (m)
+pea_soldier.shoot.muzzleHeight,1,총구의 높이 (m)
+pea_soldier.shoot.muzzleForward,0.95,총구가 몸 앞으로 나온 거리 (m)
+pea_soldier.shoot.near,3,이보다 가까이 붙으면 쏘지 못하고 물러난다 (m)
+pea_soldier.shoot.calm,3.8,물러나다가 이만큼 벌어지면 다시 겨눈다 (m)
+pea_soldier.shoot.backFactor,1.25,물러날 때 속도에 곱하는 값
+pea_soldier.shoot.backLook,0.7,물러날 쪽이 막혔는지 몸 앞으로 이만큼 살핀다 (m)
+windup_mouse.windup.every,14,태엽 한 번으로 달리는 거리 (m). 날아가거나 들린 거리는 세지 않는다
+windup_mouse.windup.time,1.2,멈춰서 태엽을 감는 시간 (초). 기절하거나 조용하면 그동안은 감지 못한다
+windup_mouse.windup.damage,2,태엽을 감는 동안 받는 피해에 곱하는 값
+hammer_mole.smash.range,5,이 거리 안의 함정을 노린다 (m). 등신대는 settings.csv의 enemy.decoyRange를 따른다
+hammer_mole.smash.windup,1.2,겨누는 시간 (초)
+hammer_mole.smash.rest,0.7,내리친 뒤 다시 움직이기까지 (초)
+hammer_mole.smash.most,3,한 마리가 고장 내거나 부수는 수
+hammer_mole.smash.damage,100,등신대와 상자 벽에 한 번에 주는 피해
+hammer_mole.smash.reach,2.3,벽과 가구 위의 함정에 뿅망치가 닿는 거리 (m)
+hammer_mole.smash.step,0.7,바닥 함정은 가운데에서 이만큼까지 올라서서 친다 (m)
+hammer_mole.smash.patience,4,이만큼 걸려도 닿지 못하면 포기한다 (초)
+hammer_mole.smash.throws,2,노리는 동안 같은 종류의 함정에 이만큼 튕겨 나가면 노리던 것과 그 종류를 포기한다 (번)
+cymbal_monkey.cheer.range,6,이 거리 안의 적을 북돋는다 (m)
+cymbal_monkey.cheer.pace,1.3,북돋움을 받은 적의 걸음에 곱하는 값
+cymbal_monkey.cheer.interval,5,심벌즈를 치는 간격 (초). 칠 때마다 느려짐과 붙음과 겁먹음을 풀어 준다
+cymbal_monkey.cheer.windup,0.7,심벌즈를 치기 전에 벌리는 시간 (초)
+cymbal_monkey.cheer.pack,9,이 거리 안의 적들을 무리로 보고 걸음을 맞춘다 (m)
+cymbal_monkey.cheer.follow,0.25,무리 가운데에서 1m 벗어날 때마다 걸음을 바꾸는 비율
+cymbal_monkey.cheer.slowest,0.4,걸음을 가장 늦출 때 곱하는 값
+cymbal_monkey.cheer.fastest,1.7,걸음을 가장 재촉할 때 곱하는 값
+pudding.jelly.most,40,한 번에 받는 가장 큰 피해. 얼어 있는 동안에는 제한이 없다
+pudding.split.count,3,쓰러지며 갈라져 나오는 작은 푸딩의 수
+pudding.split.throwOut,3,갈라진 것이 밖으로 튀는 속도 (m/s)
+pudding.split.throwUp,5,갈라진 것이 위로 튀는 속도 (m/s)
+pudding_small.jelly.most,40,한 번에 받는 가장 큰 피해. 벽에 부딪혀도 아프지 않은 것까지 큰 푸딩과 같다
+pot_knight.shield.angle,120,냄비 뚜껑이 막는 앞쪽의 각도 (도)
+pot_knight.shield.block,0.8,뚜껑으로 막아 줄이는 피해의 비율. 밀리거나 날아가는 것은 통째로 막는다
+closet_ghost.hide.near,4,루가 이 거리 안에 오면 보인다 (m)
+closet_ghost.hide.far,5,보이던 유령은 루가 이만큼 멀어져야 다시 숨는다 (m)
+closet_ghost.hide.reveal,5,맞거나 때리려 한 뒤 드러나 있는 시간 (초)
+closet_ghost.hide.core,12,지킬 곳까지 남은 길이 이보다 짧으면 숨지 못한다 (m)
+closet_ghost.hide.stride,0.74,발자국 사이의 간격 (m)
+closet_ghost.hide.gait,0.26,발자국이 몸 가운데에서 옆으로 벗어난 거리 (m)
+dust_king.soak.time,6,젖어서 구르지도 먹지도 못하는 시간 (초)
+dust_king.soak.rest,8,마른 뒤 다시 젖어도 끄떡없는 시간 (초)
+dust_king.soak.taken,1.7,젖어서 먼지가 벗겨진 동안 받는 피해 배율
+dust_king.roll.first,4,나타난 뒤 처음 구르기까지 (초)
+dust_king.roll.interval,10,구르기를 시작한 때부터 다음 구르기까지 (초)
+dust_king.roll.resume,4,젖었다 마른 뒤 다시 구르기까지 적어도 걸리는 시간 (초). 젖은 동안에는 쉬는 시간도 멈춘다
+dust_king.roll.windup,1.4,귀를 붙잡고 몸을 마는 예고 시간 (초)
+dust_king.roll.lock,0.55,예고 시간의 이 비율까지만 루를 따라 몸을 돌린다. 그 뒤로는 피할 수 있다
+dust_king.roll.speed,11,구르는 속도 (m/s)
+dust_king.roll.length,10,구르는 거리 (m)
+dust_king.roll.width,3.3,맞는 길의 폭 (m). 바닥에 그리는 폭과 같다
+dust_king.roll.minLength,6,루가 안 보일 때 길이 이만큼 곧아야 길을 따라 구른다 (m)
+dust_king.roll.damage,30,부딪힌 루의 피해
+dust_king.roll.shove,26,부딪힌 루를 옆으로 밀쳐 내는 속도 (m/s). 금방 줄어든다
+dust_king.roll.sight,13,루가 이 거리 안에 보이면 루에게 구른다 (m)
+dust_king.roll.rest,0.6,다 구르고 몸을 펴는 시간 (초)
+dust_king.roll.dizzy,2,벽에 부딪히거나 막혀서 어지러운 시간 (초)
+dust_king.roll.parryGauge,40,되받아치기로 막혔을 때 차는 그로기 게이지. 되받아치기의 기절도 따로 찬다
+dust_king.devour.range,4,이 거리 안의 털뭉치를 먹는다 (m)
+dust_king.devour.heal,150,하나를 먹을 때마다 차는 체력
+dust_king.devour.most,1500,먹어서 채울 수 있는 체력을 모두 더한 값
+dust_king.devour.time,0.45,빨아들이는 시간 (초)
+dust_king.devour.pause,0.7,삼킨 뒤 다시 먹기까지 (초)
+dust_king.devour.afterShed,3,털뭉치를 떨군 뒤 다시 먹기까지 (초)
+dust_king.devour.mouthHeight,0.9,입의 높이 (m)
+dust_king.devour.mouthForward,1.1,입이 몸 가운데에서 앞으로 나온 거리 (m)
+dust_king.shed.count,8,한 번에 떨구는 수
+dust_king.shed.throwOut,3.2,떨군 것이 밖으로 튀는 속도 (m/s)
+dust_king.shed.throwUp,5.5,떨군 것이 위로 튀는 속도 (m/s)
+mower.ram.first,5,나타난 뒤 처음 돌진하기까지 (초)
+mower.ram.interval,12,돌진을 시작한 때부터 다음 돌진까지 (초)
+mower.ram.resume,2,무엇에 막혀 있다가 풀린 뒤 다시 돌진하기까지 적어도 걸리는 시간 (초)
+mower.ram.windup,2,엔진을 울리며 겨누는 예고 시간 (초)
+mower.ram.lock,0.62,예고 시간의 이 비율까지만 루를 따라 몸을 돌린다. 그 뒤로는 피할 수 있다
+mower.ram.speed,16,돌진하는 속도 (m/s)
+mower.ram.length,16,돌진하는 거리 (m)
+mower.ram.width,3.4,맞는 길의 폭 (m). 바닥에 그리는 폭과 같다. 이 안의 바닥 함정이 고장 난다
+mower.ram.minLength,9,루가 안 보일 때 길이 이만큼 곧아야 길을 따라 돌진한다 (m)
+mower.ram.damage,35,부딪힌 루의 피해
+mower.ram.shove,28,부딪힌 루를 옆으로 밀쳐 내는 속도 (m/s). 금방 줄어든다
+mower.ram.sight,16,루가 이 거리 안에 보이면 루에게 돌진한다 (m)
+mower.ram.rest,0.8,다 달리고 멈춰 숨을 고르는 시간 (초)
+mower.ram.dizzy,4,벽이나 나무에 들이받거나 되받아치기에 막혀서 멈춘 시간 (초)
+mower.ram.parryGauge,30,되받아치기로 막혔을 때 차는 그로기 게이지. 되받아치기의 기절도 따로 찬다
+mower.ram.taken,1.5,들이받고 멈춘 동안 받는 피해 배율
+mower.ram.again,1,체력이 첫 고비(bosses.csv의 marks) 아래일 때 이어서 더 돌진하는 수
+mower.ram.againWindup,1.1,이어서 돌진하기 전에 다시 겨누는 시간 (초)
+mower.ram.nose,0.75,맞는 몸보다 앞으로 튀어나온 앞턱의 길이 (m). 이만큼 앞에서 벽에 부딪힌다. 모델을 바꾸면 함께 고친다
+mower.ram.crash,300,벽이나 나무나 책장에 들이받았을 때 제 힘에 다치는 피해
+mower.ram.bounce,0.8,들이받거나 되받아치기에 막혔을 때 뒤로 튕기는 거리 (m)
+mower.ram.spin,1.1,튕기며 루가 있는 쪽으로 도는 가장 큰 각도 (라디안)
+mower.spew.first,9,나타난 뒤 처음 뿜기까지 (초)
+mower.spew.interval,12,뿜기를 시작한 때부터 다음에 뿜기까지 (초)
+mower.spew.near,7,루가 이 거리 안에 오면 뿜는다 (m)
+mower.spew.windup,1,잔디를 잔뜩 머금고 겨누는 예고 시간 (초)
+mower.spew.lock,0.6,예고 시간의 이 비율까지만 루를 따라 몸을 돌린다
+mower.spew.range,8,잔디가 닿는 거리 (m)
+mower.spew.arc,70,뿜는 부채꼴의 각도 (도)
+mower.spew.time,1,뿜는 시간 (초)
+mower.spew.reachTime,0.35,잔디가 끝까지 날아가는 시간 (초)
+mower.spew.damage,16,잔디에 맞은 루의 피해
+mower.spew.shove,20,잔디에 맞은 루를 뒤로 밀어내는 속도 (m/s). 금방 줄어든다
+mower.spew.rest,0.4,다 뿜고 입을 닫는 시간 (초)
+robot.quake.first,6,나타난 뒤 처음 발을 구르기까지 (초)
+robot.quake.interval,10,발을 구르기 시작한 때부터 다음에 구르기까지 (초)
+robot.quake.windup,1.3,한 발을 번쩍 드는 예고 시간 (초)
+robot.quake.radius,5,이 거리 안의 함정이 고장 나고 바닥을 딛은 루가 다친다 (m)
+robot.quake.damage,18,울림에 맞은 루의 피해
+robot.quake.shove,16,울림에 맞은 루를 밀어내는 속도 (m/s). 금방 줄어든다
+robot.quake.hop,0.35,발이 바닥에서 이보다 높으면 울림에 맞지 않는다 (m). 때맞춰 뛰면 피한다
+robot.quake.rest,0.7,구르고 나서 몸을 추스르는 시간 (초)
+robot.stumble.range,9,그로기가 될 때 부러진 난간이 이 거리 안이면 떨어진다 (m)
+robot.stumble.times,2,떨어뜨릴 수 있는 횟수
+robot.stumble.speed,3.4,비틀거리며 걸어가는 속도 (m/s)
+robot.stumble.damage,800,떨어졌을 때의 피해. 높이나 다른 배율과 상관없다
+robot.stumble.lie,2.2,떨어진 자리에 널브러져 있는 시간 (초). 그로기가 더 길면 그만큼 더 누워 있다
+robot.punch.first,2,둘째 단계가 된 뒤 처음 주먹을 쏘기까지 (초)
+robot.punch.interval,6,주먹을 겨누기 시작한 때부터 다음에 겨누기까지 (초)
+robot.punch.windup,1.4,주먹을 뒤로 빼며 겨누는 예고 시간 (초)
+robot.punch.lock,0.65,예고 시간의 이 비율까지만 루를 따라 겨눈다. 그 뒤로는 피할 수 있다
+robot.punch.range,14,주먹이 날아가는 거리 (m)
+robot.punch.speed,15,주먹이 날아가는 속도 (m/s)
+robot.punch.radius,0.6,주먹의 반지름 (m). 바닥에 그리는 폭의 반이다
+robot.punch.height,1.7,주먹이 나가는 높이 (m)
+robot.punch.forward,1.2,주먹이 몸 가운데에서 앞으로 나와 있는 거리 (m)
+robot.punch.damage,30,주먹에 맞은 루의 피해
+robot.punch.shove,24,주먹에 맞은 루를 밀어내는 속도 (m/s). 금방 줄어든다
+robot.punch.rest,1.2,쏘고 나서 새 주먹을 끼우는 시간 (초)
+robot.punch.back,200,되돌아간 주먹이 로봇에게 주는 피해. 되받아치기의 배율(parry.power)을 곱한다
+robot.punch.gauge,45,되돌아간 주먹에 맞았을 때 차는 그로기 게이지
+robot.eject.time,1.8,마지막 고비에 닿은 뒤 떨다가 조종석이 떨어져 나오기까지 (초). 그동안 다치지 않는다
+robot.eject.up,2.9,조종석이 나오는 높이 (m)
+robot_cockpit.pilot.height,2.8,나는 높이 (m). 바닥에서 발밑까지
+robot_cockpit.pilot.lowHeight,1,천장이 낮은 곳에서 나는 높이 (m)
+robot_cockpit.pilot.climb,2.6,떠오르는 빠르기 (m/s)
+robot_cockpit.pilot.sink,4,내려오는 빠르기 (m/s)
+robot_cockpit.pilot.ease,6,나는 높이에 가까워질 때 느려지는 정도. 작을수록 천천히 다가간다
+robot_cockpit.pilot.gap,0.2,"천장, 가구와 몸 사이에 두는 틈 (m)"
+robot_cockpit.pilot.glide,5,가구 위에서 떨어질 때 가까운 바닥 쪽으로 미끄러지는 빠르기 (m/s)
+robot_cockpit.pilot.restTime,0,떨어져 있는 시간(down)이 지난 뒤 다시 날기까지 더 걸리는 시간 (초)
+robot_cockpit.pilot.walkFactor,1,땅에서 속도에 곱하는 값. 떨어져 있는 동안에는 걷지 않으므로 쓰이지 않는다
+robot_cockpit.pilot.stunFall,0.4,이보다 길게 기절하면 떨어진다 (초)
+robot_cockpit.pilot.diveRange,6.5,지킬 곳이 이보다 가까우면 내리꽂힌다 (m)
+robot_cockpit.pilot.diveHeight,1,내리꽂힐 때의 높이 (m)
+robot_cockpit.pilot.dizzy,2,떨어져 나온 뒤 제자리에서 빙글빙글 도는 시간 (초)
+robot_cockpit.pilot.down,3,"젖거나 조용해지거나 덮여서 땅에 떨어져 있는 시간 (초). 떨어지는 동안은 세지 않는다"
+robot_cockpit.pilot.again,6,다시 난 뒤 무엇에 걸려도 떨어지지 않는 시간 (초)
+robot_cockpit.pilot.taken,1.5,땅에 떨어져 있는 동안 받는 피해 배율
+fridge.door.first,6,나타난 뒤 처음 문을 열려고 멈추기까지 (초)
+fridge.door.interval,12,문을 열려고 멈춘 때부터 다음에 멈추기까지 (초)
+fridge.door.hasty,9,체력이 첫 고비(bosses.csv의 marks) 아래일 때의 간격 (초)
+fridge.door.shut,2.2,문을 닫고 나서 적어도 이만큼은 걷는다 (초). 불이 끊이지 않아도 한 자리에 서 있지 않게 한다
+fridge.door.windup,1.2,문을 덜컹거리는 예고 시간 (초)
+fridge.door.time,5,문이 열려 있는 시간 (초)
+fridge.door.melt,3,문이 열린 동안 불에 타면 더 열려 있는 시간 (초). 한 번 열 때 한 번뿐이다
+fridge.door.close,0.5,문을 쾅 닫고 자세를 고치는 시간 (초)
+fridge.door.block,0.7,문을 닫고 있을 때 막는 피해의 비율 (0~1)
+fridge.door.taken,2,문이 열려 있을 때 받는 피해 배율
+fridge.serve.count,2,문을 한 번 열 때 나오는 푸딩의 수
+fridge.serve.most,8,맵에 푸딩이 이만큼 있으면 더 나오지 않는다 (마리)
+fridge.serve.delay,0.35,문이 열리고 나서 푸딩이 뛰어나오기까지 (초)
+fridge.serve.throwOut,3.5,푸딩이 앞으로 뛰어나오는 속도 (m/s)
+fridge.serve.throwUp,4,푸딩이 위로 뛰어오르는 속도 (m/s)
+fridge.frost.range,7,찬 김이 닿는 거리 (m). 보스의 가운데부터 잰다
+fridge.frost.arc,90,찬 김의 부채꼴 각도 (도)
+fridge.frost.reachTime,0.7,찬 김이 끝까지 퍼지는 시간 (초)
+fridge.frost.freeze,8,찬 김을 쐰 함정이 얼어 멈추는 시간 (초). 한 번 열 때 한 번만 언다
+fridge.frost.slow,0.55,찬 김 속의 루의 걸음 배율
+fridge.frost.linger,0.6,찬 김에서 벗어난 루가 다시 빨라지기까지 (초)
