@@ -32,6 +32,6 @@ alley,rug,fork,kitchen_1,0,,0,2,6,노란 칸을 상자 벽으로 모두 막으�
 sink,rug,water,kitchen_1,0,,0,2,4,"넘친 물을 밟은 적은 흠뻑 젖어요. 물 위에 전기를 놓으면 두 배!"
 fall,rug,drop,lou_room_1,0,,0,2,5,"여기서 난간 너머로 떨어뜨리면 1층부터 다시 걸어와요. 세 번째에는 꼭 쓰러져요!"
 pad,prepare,,lou_room_1,1,,0,0,9,"1층의 이불과 쿠션 더미를 밟으면 2층으로 튀어 올라요. 난간에서 뛰어내려도 안 다쳐요"
-place,prepare,,livingroom_1,1,place,2,0,0,괴물이 {core}까지 오면 안 돼요. {traps} 함정을 고르고 클릭해서 놓으세요
-ready,prepare,,livingroom_1,1,start,1,0,0,함정을 더 놓아도 돼요. 다 됐으면 [G] 시작!
-swap,prepare,,livingroom_1,3,swap,1,0,0,[E] {swap} 꺼내 보세요
+place,prepare,,yard_1,1,place,2,0,0,괴물이 {core}까지 오면 안 돼요. {traps} 함정을 고르고 클릭해서 놓으세요
+ready,prepare,,yard_1,1,start,1,0,0,함정을 더 놓아도 돼요. 다 됐으면 [G] 시작!
+swap,prepare,,yard_1,3,swap,1,0,0,[E] {swap} 꺼내 보세요
