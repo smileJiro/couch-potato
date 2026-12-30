@@ -6,7 +6,7 @@
   "tileSize": 2, "wallHeight": 5, "fenceHeight": 1.5, "doorHeight": 3.4, "ceilingHeight": 5, "lowCeilingHeight": 3, "railHeight": 1, "heightStep": 0.5,
   "indoor": true, "outdoor": [[0, 17, 0, 22], [56, 23, 56, 28], [0, 24, 15, 37], [31, 0, 36, 0]],
   "coreBox": { "half": [1.5, 0.45, 0.85], "camera": { "center": [0, 1, 0], "half": [1.6, 1, 0.95] } },
-  "cameraBlocks": [], "startYaw": 90,
+  "cameraBlocks": [], "fadingLeaves": true, "startYaw": 90,
   "map": [
     "                               #4444#                    ",
     "                ################DDDD###                  ",

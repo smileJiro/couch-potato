@@ -4,6 +4,7 @@ burn_out,burn,wet,remove,0,불붙은 적이 젖으면 꺼진다
 wet_freeze,wet,cold,frozen,1,젖은 적은 냉기에 닿자마자 얼어붙는다
 burn_tick,burn,second,percent,3,한 단마다 1초에 최대 체력의 몇 %를 다치는지
 burn_boss,boss,burn,scale,0.1,보스에게는 화상 피해에 이만큼 곱한다
+burn_pilot,pilot,burn,scale,0.33,로봇 조종석은 로봇의 몸과 같은 빠르기로 탄다. 몸보다 체력이 작아 배율이 다르다. 없으면 전기 그릴 하나에 거의 끝난다
 oil_burn,oil,burn,stacks,3,기름 묻은 적에게 불이 붙으면 화상이 한 번에 이 단까지 오른다
 oil_fire,oil,fire,burn,3,기름 묻은 적이 불에 닿으면 곧바로 화상. value는 단
 burn_oil,burn,oil,burn,3,불붙은 적에게 기름이 묻어도 화상이 이 단까지 오른다

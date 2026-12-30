@@ -308,7 +308,7 @@ kitchen_3_6_38,kitchen_3,6,40,fluff_small,27,0.28,3
 kitchen_3_7_39,kitchen_3,7,0,fluff_small,8,0.6,1
 kitchen_3_7_40,kitchen_3,7,12,fluff_small,14,0.5,4
 kitchen_3_8_41,kitchen_3,8,0,fluff_small,8,0.6,1
-kitchen_3_8_42,kitchen_3,8,9,fluff_small,1,1,1
+kitchen_3_8_42,kitchen_3,8,9,fridge,1,1,1
 kitchen_3_8_43,kitchen_3,8,20,pudding,3,1.6,1
 kitchen_3_8_44,kitchen_3,8,22,fluff_small,12,0.45,2
 kitchen_3_8_45,kitchen_3,8,42,pudding,4,1.4,4
@@ -440,7 +440,7 @@ lou_room_3_6_37,lou_room_3,6,40,fluff_small,26,0.28,4
 lou_room_3_7_38,lou_room_3,7,0,fluff_small,8,0.7,1
 lou_room_3_7_39,lou_room_3,7,12,fluff_small,18,0.5,3
 lou_room_3_8_40,lou_room_3,8,0,fluff_small,10,0.6,1
-lou_room_3_8_41,lou_room_3,8,9,fluff_small,1,1,1
+lou_room_3_8_41,lou_room_3,8,9,robot,1,1,1
 lou_room_3_8_42,lou_room_3,8,20,fluff_small,16,0.4,1
 lou_room_3_8_43,lou_room_3,8,22,fluff_small,12,0.5,3
 lou_room_3_8_44,lou_room_3,8,42,fluff_small,14,0.4,2
