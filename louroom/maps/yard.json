@@ -100,9 +100,8 @@
   ],
   "marks": {
     "first_floor": { "show": [26, 31], "ok": [25, 30, 27, 32] },
-    "wet_road": { "show": [22, 27] },
-    "wet_wall": { "show": [24, 26, 24, 27], "face": 3, "ok": [20, 22, 24, 27] },
-    "wait": { "show": [28, 33] }
+    "wet_road": { "show": [22, 25] },
+    "wet_wall": { "show": [24, 20, 24, 22], "face": 3, "ok": [20, 20, 24, 22] }
   },
   "shelves": [
     { "at": [12, 5], "dir": 0 },
