@@ -17,7 +17,6 @@ aim.height,1.15,총구가 있는 높이 (m)
 aim.forward,0.8,총구가 몸 앞으로 나온 거리 (m)
 aim.side,0.2,총구가 오른쪽으로 비킨 거리 (m)
 aim.minDistance,3,조준점이 이보다 가까우면 이만큼 앞을 겨눈다 (m). 바로 옆 벽을 스칠 때 줄기가 꺾이지 않는다
-aim.blockedGap,0.7,겨눈 곳보다 이만큼 앞에서 막히면 조준점이 회색이 된다 (m)
 physics.gravity,22,중력
 physics.enemyBounce,0.45,날아간 적이 튕기는 정도 (0~1)
 physics.enemyFriction,0.6,날아간 적이 바닥에서 미끄러지는 정도. 클수록 빨리 멈춘다

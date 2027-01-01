@@ -8,7 +8,6 @@ shock,prepare,bug_zapper,yard_1,1,place,1,0,0,젖으면 전기가 두 배! [trap
 go,prepare,,yard_1,1,start,1,0,0,다 됐으면 [start] 시작! 함정을 더 놓아도 돼요,basics,hud:wave,,
 double,boosted,bug_zapper,yard_1,0,,0,1.5,3,방금 두 배! 젖은 적은 전기에 약해요,double,foe,,
 gates,gates,,yard_1,0,,0,3,6,지도의 빨간 점이 괴물이에요. 이제 두 곳에서 와요!,gates,hud:map,,dim
-meet,fight,,yard_1,1,,0,0,0,곧 괴물이 와요! 빛나는 곳에서 기다리세요,fight,mark:wait,,
 hit,facing,fluff_small,yard_1,0,strike,1,3,0,때려 보세요! [attack],fight,foe,1,dim;freeze
 charge,fight,,yard_1,0,charge,1,0,20,꾹 눌렀다 떼면 크게 한 방! [charge],fight,,,
 lou_hp,fight,,yard_1,0,,0,0,5,내 체력은 여기! 안 맞고 있으면 다시 차요,fight,hud:lou,,
