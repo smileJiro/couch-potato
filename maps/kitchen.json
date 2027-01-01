@@ -47,6 +47,9 @@
     " #..............#...................#                    ",
     " #FFFFFFFFFFFFFF#####################                    "
   ],
+  "pits": [
+    { "id": "cellar", "at": [6, 28, 7, 31], "phase": 2, "look": "hatch", "finish": "cheese" }
+  ],
   "spots": [
     { "id": "K-1a", "kinds": ["corner"], "at": [3, 14, 6, 17], "phase": 1, "traps": ["vacuum_cleaner", "cooking_oil", "lego_field"] },
     { "id": "K-1b", "kinds": ["choke"], "at": [52, 24, 54, 27], "phase": 1, "traps": ["clothesline", "sticky_mat", "junk_box"] },

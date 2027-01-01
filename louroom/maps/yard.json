@@ -68,6 +68,9 @@
     "#####################################################   ",
     "#####################################################   "
   ],
+  "pits": [
+    { "id": "burrow", "at": [16, 28, 18, 29], "phase": 2, "look": "burrow", "finish": "bone" }
+  ],
   "spots": [
     { "id": "Y-1a", "kinds": ["choke"], "at": [8, 2, 11, 4], "phase": 1, "traps": ["clothesline", "lego_field"] },
     { "id": "Y-1b", "kinds": ["choke"], "at": [42, 6, 45, 9], "phase": 1, "traps": ["bug_zapper", "sticky_mat"] },
@@ -92,7 +95,7 @@
     { "id": "Y-4b", "kinds": ["straight"], "at": [20, 23, 24, 25], "phase": 1, "traps": ["paint_bucket", "junk_box", "blanket_drop"] },
     { "id": "Y-4c", "kinds": ["merge"], "at": [40, 25, 43, 28], "phase": 2, "traps": ["vacuum_cleaner", "mouse_trap", "piggy_bank"] },
     { "id": "Y-4d", "kinds": ["choke"], "at": [37, 28, 38, 32], "phase": 2, "traps": ["clothesline", "sticky_mat", "mouse_trap"] },
-    { "id": "Y-4e", "kinds": ["choke"], "at": [16, 28, 18, 32], "phase": 2, "traps": ["junk_box", "clothesline", "paint_bucket"] },
+    { "id": "Y-4e", "kinds": ["choke"], "at": [16, 30, 18, 32], "phase": 2, "traps": ["junk_box", "clothesline", "paint_bucket"] },
     { "id": "Y-5a", "kinds": ["merge"], "at": [24, 31, 27, 34], "phase": 1, "traps": ["lego_field", "bug_zapper", "mouse_trap", "piggy_bank"] },
     { "id": "Y-5b", "kinds": ["drop"], "at": [35, 28, 36, 31], "phase": 2, "traps": ["spring_cushion", "fan", "bubble_machine"] },
     { "id": "Y-5c", "kinds": ["mount"], "at": [27, 29, 27, 29], "phase": 1, "traps": ["dart_turret"] },
@@ -113,7 +116,7 @@
     { "at": [25, 28], "dir": 0 },
     { "at": [3, 33], "dir": 1 },
     { "at": [16, 23], "dir": 3 },
-    { "at": [17, 28], "dir": 0 },
+    { "at": [12, 32], "dir": 1 },
     { "at": [45, 18], "dir": 0 },
     { "at": [39, 24], "dir": 1 },
     { "at": [40, 32], "dir": 2 },

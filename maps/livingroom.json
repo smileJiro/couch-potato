@@ -52,6 +52,9 @@
     "  #...........#                                       ",
     "  #############                                       "
   ],
+  "pits": [
+    { "id": "bookmark", "at": [6, 35, 7, 37], "phase": 2, "look": "boards", "finish": "bookmark" }
+  ],
   "spots": [
     { "id": "L-1a", "kinds": ["choke"], "at": [6, 2, 9, 4], "phase": 1, "traps": ["lego_field", "clothesline"] },
     { "id": "L-1b", "kinds": ["mount"], "at": [12, 5, 12, 5], "phase": 1, "traps": ["balloon_launcher", "beehive"] },
@@ -74,7 +77,7 @@
     { "id": "L-3e", "kinds": ["mount"], "at": [34, 12, 34, 12], "phase": 1, "traps": ["balloon_launcher", "dart_turret"] },
     { "id": "L-3f", "kinds": ["choke"], "at": [31, 19, 35, 19], "phase": 1, "traps": ["lego_field", "bug_zapper", "clothesline"] },
     { "id": "L-3g", "kinds": ["corner"], "at": [42, 32, 45, 35], "phase": 1, "traps": ["bug_zapper", "vacuum_cleaner", "oil_slick"] },
-    { "id": "L-3h", "kinds": ["corner"], "at": [6, 37, 10, 40], "phase": 2, "traps": ["oil_slick", "mini_fridge", "vacuum_cleaner"] },
+    { "id": "L-3h", "kinds": ["corner"], "at": [5, 38, 10, 41], "phase": 2, "traps": ["oil_slick", "mini_fridge", "vacuum_cleaner"] },
     { "id": "L-3i", "kinds": ["choke"], "at": [36, 11, 39, 11], "phase": 3, "traps": ["lego_field", "mouse_trap", "clothesline"] },
     { "id": "L-4a", "kinds": ["corner"], "at": [28, 22, 30, 25], "phase": 3, "traps": ["bug_zapper", "mini_fridge", "speaker"] },
     { "id": "L-4b", "kinds": ["mount"], "at": [34, 26, 34, 26], "phase": 1, "traps": ["dart_turret", "balloon_launcher"] },

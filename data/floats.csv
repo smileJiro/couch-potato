@@ -1,5 +1,6 @@
 ﻿id,kind,status,element,source,text,color,size,life,gather,atOnce,least,most,from,up,side,description
 homerun,damage,,,homerun,{n},#ffffff,19,0.6,0,0,0,0,feet,1.4,0,맵 밖으로 날아가 사라지는 적. 숫자 대신 홈런이라고 따로 알린다
+pit,damage,,,pit,{n},#ffffff,19,0.6,0,0,0,0,feet,1.4,0,구멍에 빠진 것. 떨어지는 모습과 소리가 알리므로 숫자도 글도 띄우지 않는다
 shock,damage,,shock,,{n},#8ff6ff,19,0.6,0,0,0,24,feet,1.4,0,감전
 shatter,damage,,shatter,,{n},#bfeaff,23,0.7,0,0,0,12,head,0.1,0,얼음이 깨지며 더 아픈 것
 bees,damage,bees,,,{n},#fff06b,19,0.8,1,0,1,5,head,-0.1,-1.3,벌에 쏘이는 동안
