@@ -1,9 +1,22 @@
-﻿id,when,target,stage,wave,until,count,range,seconds,text
+﻿id,when,target,stage,wave,until,count,amount,seconds,text,group,point,lock,effects
+guard,prepare,,yard_1,1,see,1,35,8,{core:을} 지키세요! 화살표 쪽을 돌아보세요,basics,core,1,
+guard_hp,prepare,,yard_1,1,,0,0,4,괴물이 닿으면 체력이 깎여요,basics,core;hud:core,1,dim
+buy,prepare,lego_field,yard_1,1,pick,1,0,0,함정은 골드로 사요. [trap] {target:을} 골라 보세요,basics,trap;hud:coins,1,dim
+lay,prepare,lego_field,yard_1,1,place,1,0,0,[trap] {target:을} 빛나는 바닥에! [place],basics,mark:first_floor;trap;hud:coins,1,
+soak,prepare,bug_zapper,yard_1,1,reach,1,2,0,연못을 지난 적은 흠뻑 젖어요. 빛나는 곳으로 가 보세요,basics,mark:wet_road,1,
+shock,prepare,bug_zapper,yard_1,1,place,1,0,0,젖으면 전기가 두 배! [trap] {target:을} 빛나는 벽에 [place],basics,mark:wet_wall;trap,1,
+go,prepare,,yard_1,1,start,1,0,0,다 됐으면 [start] 시작! 함정을 더 놓아도 돼요,basics,hud:wave,,
+double,boosted,bug_zapper,yard_1,0,,0,1.5,3,방금 두 배! 젖은 적은 전기에 약해요,double,foe,,
+gates,gates,,yard_1,0,,0,3,6,지도의 빨간 점이 괴물이에요. 이제 두 곳에서 와요!,gates,hud:map,,dim
+meet,fight,,yard_1,1,,0,0,0,곧 괴물이 와요! 빛나는 곳에서 기다리세요,fight,mark:wait,,
+hit,facing,fluff_small,yard_1,0,strike,1,3,0,때려 보세요! [attack],fight,foe,1,dim;freeze
+charge,fight,,yard_1,0,charge,1,0,20,꾹 눌렀다 떼면 크게 한 방! [charge],fight,,,
+lou_hp,fight,,yard_1,0,,0,0,5,내 체력은 여기! 안 맞고 있으면 다시 차요,fight,hud:lou,,
+more,prepare,,yard_1,2,,0,0,8,번 골드로 함정을 더 놓으세요,more,hud:coins,,
 mount,selected,object,,0,place,1,0,0,"빛나는 자리에 달아요. 책장, 선반, 가구 위에도 돼요"
 parcel_wall,selected,parcel_wall,,0,place,1,0,0,길을 막으면 적이 돌아가요. 새 화살표를 보세요
 broken,broken,,,0,repair,1,0,0,고장 난 함정은 가까이 가서 한 대 치면 고쳐져요
 iced,iced,,,0,repair,1,0,0,꽁꽁 언 함정은 가까이 가서 한 대 치면 깨져요
-wet_shock,wet_before,bug_zapper,,0,,0,0,3,젖은 적은 전기가 두 배!
 dust_king,alive,dust_king,,0,,0,0,6,"먼지 대왕: 물에 젖으면 구르지도, 털뭉치를 먹지도 못해요"
 mower,alive,mower,,0,,0,0,6,"폭주 잔디깎이: 앞에 나서서 벽이나 나무를 등지고 있다가 피하세요. 들이받으면 크게 다치고 멈춰요"
 robot_cockpit,alive,robot_cockpit,,0,,0,0,6,"조종석이 달아나요! 물에 적시거나, 스피커나 이불을 맞히면 땅에 떨어져요"
@@ -13,7 +26,7 @@ paper_plane,alive,paper_plane,,0,fell,1,0,12,"종이비행기: 바닥 함정은 
 closet_ghost,alive,closet_ghost,,0,,0,0,5,"옷장 유령: 멀리서는 안 보여요. 발자국 앞에 물을 쏘아 적시세요"
 pot_knight,alive,pot_knight,,0,,0,0,5,"냄비 기사: 앞에서 치면 막아요. 흡착으로 뚜껑을 벗기세요"
 pudding,alive,pudding,,0,,0,0,5,"푸딩: 큰 한 방은 안 통해요. 레고 밭과 물총으로 여러 번 때리세요"
-windup_mouse,alive,windup_mouse,,0,,0,0,4,"태엽 쥐: 아주 빨라요. 멈춰서 태엽을 감을 때 치면 두 배로 아파요"
+windup_mouse,alive,windup_mouse,,0,,0,0,4,"태엽 쥐: 아주 빨라요. 멈춰서 태엽을 감을 때 치세요"
 fridge,alive,fridge,,0,,0,0,6,"냉장고 대장: 문이 열리면 두 배로 아파해요. 찬 김을 피해 옆에서 치고, 불을 붙이면 더 오래 열려요"
 hammer_mole,alive,hammer_mole,,0,,0,0,4,"뿅망치 두더지: 함정을 고장 내요. 겨누는 동안 뒤에서 치세요"
 cymbal_monkey,alive,cymbal_monkey,,0,,0,0,4,"심벌즈 원숭이: 둘레의 적을 빠르게 하고 풀어 줘요. 흡착으로 꺼내세요"
@@ -21,17 +34,13 @@ pea_soldier,alive,pea_soldier,,0,,0,0,4,"콩알탄 병정: 멀리서 콩을 쏴�
 block_golem,alive,block_golem,,0,,0,0,4,"블록 골렘: 잘 안 밀려요. 물에 적신 뒤 전기 파리채로 치세요"
 fluff_big,alive,fluff_big,,0,,0,0,4,"왕 털뭉치: 가까이 가면 덤벼요. 잡동사니 상자 밑으로 데려가세요"
 fluff_small,alive,fluff_small,,0,,0,0,4,"꼬마 털뭉치: 약하지만 떼로 와요. 쿠션으로 날려 버리세요"
-grab,near,fluff_big,,0,drop,1,6,10,[Q] 큰 괴물을 붙여서 함정 앞에 내려놓으세요
-fight,fight,,,1,attack;charge,1,0,20,"클릭으로 공격하고, 우클릭을 꾹 눌렀다 떼면 크게 한 방!"
+grab,near,fluff_big,,0,drop,1,6,10,[skill] 큰 괴물을 붙여서 함정 앞에 내려놓으세요
 rug,rug,choke,,0,,0,2,3,좁은 길에 놓으면 모두 밟고 지나가요
 homerun,rug,drop,yard_1,0,,0,2,4,"여기서 울타리 너머로 날리면 홈런! 한 방에 끝나요"
-pond,rug,water,yard_1,0,,0,2,4,"연못을 지난 적은 흠뻑 젖어요. 나온 자리에 전기를 놓으면 두 배!"
-counter,prepare,,kitchen_1,1,,0,0,6,적은 조리대를 못 넘어요. [스페이스]로 뛰어넘어 골목 사이를 가로지르세요
+counter,prepare,,kitchen_1,1,,0,0,6,적은 조리대를 못 넘어요. [jump] 뛰어넘어 골목 사이를 가로지르세요
 shutter,prepare,,kitchen_2,1,,0,0,6,배식 셔터가 올라가 적이 지름길로 와요. 새 화살표를 보세요
 alley,rug,fork,kitchen_1,0,,0,2,6,노란 칸을 상자 벽으로 모두 막으면 적이 옆 골목으로 돌아가요
 sink,rug,water,kitchen_1,0,,0,2,4,"넘친 물을 밟은 적은 흠뻑 젖어요. 물 위에 전기를 놓으면 두 배!"
 fall,rug,drop,lou_room_1,0,,0,2,5,"여기서 난간 너머로 떨어뜨리면 1층부터 다시 걸어와요. 세 번째에는 꼭 쓰러져요!"
 pad,prepare,,lou_room_1,1,,0,0,9,"1층의 이불과 쿠션 더미를 밟으면 2층으로 튀어 올라요. 난간에서 뛰어내려도 안 다쳐요"
-place,prepare,,yard_1,1,place,2,0,0,괴물이 {core}까지 오면 안 돼요. {traps} 함정을 고르고 클릭해서 놓으세요
-ready,prepare,,yard_1,1,start,1,0,0,함정을 더 놓아도 돼요. 다 됐으면 [G] 시작!
-swap,prepare,,yard_1,3,swap,1,0,0,[E] {swap} 꺼내 보세요
+swap,prepare,,yard_1,3,swap,1,0,0,[swap] {swap:을} 꺼내 보세요

@@ -14,7 +14,7 @@ parcel_wall,택배 상자 벽,floor,200,block,0,0,0,0,2,2,2,0,,0,,0,0,0,0,1,0,0,
 cardboard_lou,루 등신대,floor,200,always,10,0,0,0,2,2,2,0,decoy,0,,0,0,0,0,1,0,0,싸우는 적이 루 대신 이것을 때린다. 부서져도 10초 뒤에 다시 선다,pea_soldier;fluff_big;hammer_mole;mower
 clothesline,빨랫줄,wall,175,span,7,0,0,8,0.4,12,1.4,1.25,trip,0,,0,0,0,0,1,0,0,맞은편 벽까지 줄을 맨다. 걸린 적은 넘어지고 빠를수록 더 아프다. 여덟이 걸리면 처졌다가 다시 팽팽해진다,fluff_small;windup_mouse
 mouse_trap,대왕 쥐덫,floor,225,zone,8,0,0,1,1.8,1.8,1,0,snap,260,,0,0,0,0,1,0,0,덩치 큰 적이 밟으면 콱 물어 크게 다치게 한다. 작은 적은 밟아도 터지지 않고 방패로도 막지 못한다,block_golem;hammer_mole;pot_knight
-piggy_bank,돼지 저금통,floor,150,always,0,0,0,0,8,8,4,0,savings,0,,0,0,0,0,1,0,0,가까이에서 쓰러진 적이 8코인을 더 준다. 겹쳐 놓아도 한 번만 받고 한 웨이브에 160코인까지 모은다,fluff_small;pudding
+piggy_bank,돼지 저금통,floor,150,always,0,0,0,0,8,8,4,0,savings,0,,0,0,0,0,1,0,0,가까이에서 쓰러진 적이 8골드를 더 준다. 겹쳐 놓아도 한 번만 받고 한 웨이브에 160골드까지 모은다,fluff_small;pudding
 speaker,스피커,wall,225,round,3.65,0.35,0,0,10,5,5,1.6,damage;mute,8,,0,0,0,0,1,0,0,빠앙 소리로 둘레의 적을 때리고 능력을 못 쓰게 한다. 나는 적은 떨어지고 보스는 준비하던 동작이 끊긴다,paper_plane;cymbal_monkey;pea_soldier;robot_cockpit
 bubble_machine,비눗방울 기계,wall,300,zone,5.7,0.3,0,1,5,5,3.4,1.5,bubble,0,,0,0,0,0,1,0,0,앞에서 가장 무거운 적 하나를 비눗방울에 가둔다. 그동안은 골렘도 선풍기와 쿠션에 훌쩍 날아간다,block_golem;pot_knight
 cooking_oil,식용유 웅덩이,floor,125,flammable,10,0,5,0,2.2,2.2,0.8,0,oil,25,fire,0,0,0,0,1,0,0,밟은 적이 미끄러져 꺾지 못하고 벽에 부딪혀 넘어진다. 불이 닿으면 불바다가 된다,fluff_big;windup_mouse;fluff_small;pot_knight

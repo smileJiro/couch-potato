@@ -98,6 +98,12 @@
     { "id": "Y-5c", "kinds": ["mount"], "at": [27, 29, 27, 29], "phase": 1, "traps": ["dart_turret"] },
     { "id": "Y-5d", "kinds": ["last"], "at": [28, 33, 32, 35], "phase": 1, "traps": ["sticky_mat", "mouse_trap", "lego_field"] }
   ],
+  "marks": {
+    "first_floor": { "show": [26, 31], "ok": [25, 30, 27, 32] },
+    "wet_road": { "show": [22, 27] },
+    "wet_wall": { "show": [24, 26, 24, 27], "face": 3, "ok": [20, 22, 24, 27] },
+    "wait": { "show": [28, 33] }
+  },
   "shelves": [
     { "at": [12, 5], "dir": 0 },
     { "at": [27, 9], "dir": 2 },

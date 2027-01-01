@@ -1,0 +1,23 @@
+﻿id,keys,also,when,free,hint,name,help
+mute,M,,,1,0,,[mute] 소리 끄기
+pause,Esc,,,1,0,,
+skip,클릭,아무키,film,1,0,,
+look,마우스,,,1,0,,
+forward,W,Up,,1,0,,[forward] [left] [back] [right] 이동
+left,A,Left,,1,0,,
+back,S,Down,,1,0,,
+right,D,Right,,1,0,,
+sprint,Shift,,,1,5,달리기,[sprint] 달리기
+jump,Space,,,1,0,,[jump] 점프
+place,클릭,,trap,0,0,,[place] 함정 놓기
+attack,클릭,,,0,3,평타,[attack] 공격
+putdown,우클릭,,trap,0,0,,
+charge,우클릭,,,0,4,강공격,"[charge] 꾹 눌러 모으기, 떼면 {charge}"
+skill,Q,,,0,2,스킬,[skill] {skill}
+weapon,1,,,0,0,,[weapon] 무기 들기
+swap,E,,,0,1,무기 교체,[swap] 무기 바꾸기
+trap,2;3;4;5;6;7;8;9,,,0,0,,[trap] 함정 고르기
+turn,휠;R,,turn,0,0,,[turn] 함정 방향
+browse,휠,,,0,0,,
+sell,X,,,0,6,되팔기,[sell] 되팔기
+start,G,,,0,0,,[start] 웨이브 시작

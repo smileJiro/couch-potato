@@ -76,8 +76,8 @@ build.shelfHeight,2.3,벽 선반의 높이 (m)
 build.arrowLength,4,설치할 때 튕겨 나갈 방향을 보여 주는 화살표 길이 (m)
 build.sellRefundPrep,1,준비 시간에 팔 때 돌려받는 비율
 build.sellRefundCombat,0.5,전투 중에 팔 때 돌려받는 비율
-wave.breakSeconds,15,웨이브 사이 준비 시간 (초)
-wave.earlyBonus,5,G로 일찍 시작하면 남은 1초마다 받는 돈
+wave.breakSeconds,30,웨이브 사이 준비 시간 (초)
+wave.earlyBonus,3,쉬는 시간이 끝나기 전에 시작하면 남은 1초마다 받는 돈
 camera.distance,3.6,카메라 거리 (m)
 camera.height,2.5,카메라가 바라보는 높이 (m)
 camera.shoulder,0.9,루를 화면 왼쪽으로 비키는 거리 (m)
@@ -122,6 +122,18 @@ intro.outside,4,시작 컷씬: 입구 밖 이만큼 떨어진 곳에서 출발 (
 intro.stride,17,시작 컷씬: 발을 구르는 빠르기
 loadout.weapons,2,한 판에 가져가는 무기 수
 loadout.traps,8,한 판에 가져가는 함정 종류 수
+hud.fps,1,화면 오른쪽 아래에 1초에 그리는 장 수(FPS)를 작게 적는다. 0이면 적지 않는다
+guide.on,1,튜토리얼(tips.csv에서 group으로 묶은 줄)을 켠다. 0이면 뜨지 않고 한 줄 안내만 남는다
+guide.dark,0.72,안내가 가리킨 것만 남기고 나머지를 어둡게 하는 정도 (0~1)
+guide.fightDark,0.5,싸우는 중에 어둡게 하는 정도 (0~1)
+guide.fightTime,1.2,싸우는 중에는 이만큼만 어둡게 했다가 걷는다 (초)
+guide.clear,4,싸우는 중에 적이 이보다 가까이 있으면 어둡게 하지 않는다 (m)
+guide.deaf,0.35,시간이 멈춘 뒤 이만큼은 클릭을 버린다 (초). 싸우던 손이 누른 클릭에 글을 읽기도 전에 시간이 풀리지 않게 한다
+guide.turn,0.3,시간이 멈출 때 카메라가 그 적에게 돌아가는 시간 (초)
+guide.aside,9,그때 적을 화면 가운데에서 오른쪽으로 비켜 두는 각도 (도). 정면이면 루의 머리와 무기에 가린다
+guide.below,12,그때 적을 화면 가운데보다 아래에 두는 각도 (도)
+guide.veer,45,그때 화면이 루에게서 본 적의 방향보다 더 돌아가는 한도 (도). 어깨 너머로 보므로 적이 코앞이면 비켜 두려다 엉뚱한 옆을 보게 된다
+guide.first,1.5,시간을 푼 클릭이 첫 한 방으로 나갈 때까지 기억하는 시간 (초). 하던 동작이 있으면 끝나기를 기다린다
 music.crowd,12,맵에 나와 있는 적이 이보다 많거나 같으면 음악이 조인다 (마리)
 music.lowCore,0.4,지킬 곳에 남은 체력의 몫이 이보다 적거나 같으면 음악이 조인다 (0~1)
 music.hold,5,음악의 긴장을 늦추기 전에 기다리는 시간 (초). 짧으면 악단이 들락거린다

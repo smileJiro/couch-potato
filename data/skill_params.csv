@@ -1,8 +1,9 @@
 ﻿id,value,description
-suction.windup,0.17,Q를 누르고 뚫어뻥이 닿기까지 걸리는 시간 (초). 뒤로 당겼다가 내지른다
+suction.windup,0.17,스킬을 쓰고 뚫어뻥이 닿기까지 걸리는 시간 (초). 뒤로 당겼다가 내지른다
 suction.recover,0.3,찌르고 나서 자세를 되찾는 시간 (초)
 suction.lunge,5,찌르며 앞으로 내딛는 힘 (m/s)
-suction.range,3,Q를 눌렀을 때 붙일 수 있는 거리 (m). 괴물 몸 가장자리까지 잰다
+suction.range,3,스킬을 쓸 때 붙일 수 있는 거리 (m). 괴물 몸 가장자리까지 잰다
+suction.assist,20,화면 가운데의 커서에서 왼쪽이나 오른쪽으로 이 각도 안에 있는 괴물을 붙인다 (도). 여럿이면 커서에 가장 가까운 괴물이다
 suction.pullTime,0.16,뚫어뻥 끝까지 끌려오는 시간 (초)
 suction.holdDistance,1.45,들고 있을 때 루와 뚫어뻥 끝 사이 거리 (m)
 suction.holdSide,0.3,오른쪽으로 비켜 드는 거리 (m)
@@ -14,7 +15,7 @@ puddle.range,12,깔 수 있는 거리 (m)
 puddle.radius,2,웅덩이의 반지름 (m)
 puddle.life,8,웅덩이가 남아 있는 시간 (초)
 puddle.cooldown,12,한 번 쓰고 쉬는 시간 (초)
-puddle.windup,0.16,Q를 누르고 물 덩이가 나가기까지 (초)
+puddle.windup,0.16,스킬을 쓰고 물 덩이가 나가기까지 (초)
 puddle.recover,0.24,던지고 나서 자세를 되찾는 시간 (초)
 puddle.flight,0.4,물 덩이가 날아가는 시간 (초)
 puddle.wetTime,6,밟은 적이 젖어 있는 시간 (초)
@@ -37,7 +38,7 @@ snack.range,15,던질 수 있는 거리 (m)
 snack.radius,5,과자 냄새가 퍼지는 거리 (m)
 snack.time,3,과자가 남아 있는 시간 (초). 괴물은 그동안 정신이 팔린다
 snack.cooldown,14,한 번 쓰고 쉬는 시간 (초)
-snack.windup,0.18,Q를 누르고 봉지가 손을 떠나기까지 (초)
+snack.windup,0.18,스킬을 쓰고 봉지가 손을 떠나기까지 (초)
 snack.recover,0.24,던지고 나서 자세를 되찾는 시간 (초)
 snack.flight,0.5,봉지가 날아가는 시간 (초)
 snack.wallGap,1,벽을 겨눴을 때 벽에서 띄우는 거리 (m)
@@ -47,7 +48,7 @@ snack.floor,1.5,봉지와 이보다 높거나 낮은 바닥의 괴물은 냄새�
 shove.distance,10,달리는 거리 (m)
 shove.time,0.75,달리는 시간 (초)
 shove.cooldown,8,한 번 쓰고 쉬는 시간 (초)
-shove.windup,0.2,Q를 누르고 달려 나가기까지 (초)
+shove.windup,0.2,스킬을 쓰고 달려 나가기까지 (초)
 shove.recover,0.4,다 달리고 떠민 뒤 자세를 되찾는 시간 (초)
 shove.width,2.6,빗자루에 걸리는 폭 (m)
 shove.reach,1.5,앞의 괴물이 이만큼 가까워지면 걸린다 (m). 괴물 몸 가장자리까지 잰다
