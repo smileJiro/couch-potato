@@ -6,6 +6,7 @@ suction.range,3,스킬을 쓸 때 붙일 수 있는 거리 (m). 괴물 몸 가�
 suction.assist,20,화면 가운데의 커서에서 왼쪽이나 오른쪽으로 이 각도 안에 있는 괴물을 붙인다 (도). 여럿이면 커서에 가장 가까운 괴물이다
 suction.pullTime,0.16,뚫어뻥 끝까지 끌려오는 시간 (초)
 suction.holdDistance,1.45,들고 있을 때 루와 뚫어뻥 끝 사이 거리 (m)
+suction.holdNear,0.95,벽이 가까울 때 이만큼까지 당겨 든다 (m). holdDistance보다 작아야 한다. 그래도 벽에 닿으면 몸을 옆으로 돌린다
 suction.holdSide,0.3,오른쪽으로 비켜 드는 거리 (m)
 suction.holdHeight,1.3,들고 있는 높이 (m)
 suction.dropGap,0.35,내려놓을 때 루와 띄우는 거리 (m)
